@@ -1,29 +1,47 @@
 {
-  "checked_utc": "2026-11-29T10:32:32.552905Z",
+  "checked_utc": "2026-11-29T18:51:25.885438Z",
   "health_status": "failed",
   "problems": [
-    "incomplete"
+    "incomplete",
+    "collector_failed"
   ],
   "quality_status": "incomplete",
   "monitoring_eligible": false,
-  "generated_utc": "2026-11-29T10:32:03.871000Z",
-  "latest_closed_5m_end_utc": "2026-11-29T10:30:00Z",
-  "data_age_seconds": 28.682,
-  "market_data_age_seconds": 152.553,
+  "generated_utc": "2026-11-29T18:51:00.819000Z",
+  "latest_closed_5m_end_utc": "2026-11-29T18:50:00Z",
+  "data_age_seconds": 25.066,
+  "market_data_age_seconds": 85.885,
   "missing_intervals": {
     "binance": {
       "15m": [],
       "60m": []
     },
     "coinbase": {
-      "15m": [],
-      "60m": []
+      "15m": [
+        "2026-11-29T18:35:00Z",
+        "2026-11-29T18:40:00Z",
+        "2026-11-29T18:45:00Z"
+      ],
+      "60m": [
+        "2026-11-29T17:50:00Z",
+        "2026-11-29T17:55:00Z",
+        "2026-11-29T18:00:00Z",
+        "2026-11-29T18:05:00Z",
+        "2026-11-29T18:10:00Z",
+        "2026-11-29T18:15:00Z",
+        "2026-11-29T18:20:00Z",
+        "2026-11-29T18:25:00Z",
+        "2026-11-29T18:30:00Z",
+        "2026-11-29T18:35:00Z",
+        "2026-11-29T18:40:00Z",
+        "2026-11-29T18:45:00Z"
+      ]
     }
   },
   "history_quality": {
     "binance": {
       "coverage": "incomplete",
-      "missing_count": 4434,
+      "missing_count": 4462,
       "missing_intervals": [
         "2026-10-10T17:45:00Z",
         "2026-10-10T17:50:00Z",
@@ -127,11 +145,11 @@
         "2026-10-11T02:00:00Z"
       ],
       "missing_list_truncated": true,
-      "outside_backfill_horizon": 4434
+      "outside_backfill_horizon": 4462
     },
     "coinbase": {
       "coverage": "incomplete",
-      "missing_count": 6117,
+      "missing_count": 6217,
       "missing_intervals": [
         "2026-10-10T17:45:00Z",
         "2026-10-10T17:50:00Z",
@@ -235,20 +253,22 @@
         "2026-10-11T02:00:00Z"
       ],
       "missing_list_truncated": true,
-      "outside_backfill_horizon": 6117
+      "outside_backfill_horizon": 6145
     }
   },
-  "source_errors": {},
-  "unchanged_since_utc": "2026-11-29T10:32:03.871000Z",
-  "unchanged_seconds": 28.682,
+  "source_errors": {
+    "coinbase": "snapshot does not cover interval end"
+  },
+  "unchanged_since_utc": "2026-11-29T18:51:00.819000Z",
+  "unchanged_seconds": 25.066,
   "consecutive_unchanged_checks": 0,
   "latest_completed_collector": {
-    "id": 46252700927,
+    "id": 46297429824,
     "event": "schedule",
-    "created_at": "2026-11-29T10:31:05Z",
-    "updated_at": "2026-11-29T10:32:20Z",
-    "conclusion": "success",
-    "html_url": "https://github.com/devanhaozhen-ai/lfm2-spot/actions/runs/46252700927"
+    "created_at": "2026-11-29T18:49:50Z",
+    "updated_at": "2026-11-29T18:51:17Z",
+    "conclusion": "failure",
+    "html_url": "https://github.com/devanhaozhen-ai/lfm2-spot/actions/runs/46297429824"
   },
   "actions_check": "checked",
   "scheduler_dependency": "GitHub Actions; independent collector job, shared GitHub scheduler"
