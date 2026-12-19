@@ -1,77 +1,94 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-18T23:14:21.033000Z",
-  "latest_closed_5m_end_utc": "2026-12-18T23:10:00Z",
+  "generated_utc": "2026-12-19T02:10:07.201000Z",
+  "latest_closed_5m_end_utc": "2026-12-19T02:00:00Z",
   "markets": {
     "binance": {
       "15m": {
         "coverage": "complete",
         "intervals": 3,
         "expected": 3,
-        "buy_usd": 4741499.42,
-        "sell_usd": 3532189.47,
-        "cvd_usd": 1209309.95,
-        "taker_ratio": 1.34237,
+        "buy_usd": 7076580.19,
+        "sell_usd": 7770895.63,
+        "cvd_usd": -694315.44,
+        "taker_ratio": 0.91065,
         "missing_intervals": []
       },
       "60m": {
         "coverage": "complete",
         "intervals": 12,
         "expected": 12,
-        "buy_usd": 20502635.19,
-        "sell_usd": 16732701.11,
-        "cvd_usd": 3769934.08,
-        "taker_ratio": 1.2253,
+        "buy_usd": 63364265.05,
+        "sell_usd": 49740058.46,
+        "cvd_usd": 13624206.59,
+        "taker_ratio": 1.27391,
         "missing_intervals": []
       }
     },
     "coinbase": {
       "15m": {
-        "coverage": "complete",
-        "intervals": 3,
+        "coverage": "incomplete",
+        "intervals": 0,
         "expected": 3,
-        "buy_usd": 1581120.21,
-        "sell_usd": 1278978.49,
-        "cvd_usd": 302141.72,
-        "taker_ratio": 1.23624,
-        "missing_intervals": []
+        "buy_usd": null,
+        "sell_usd": null,
+        "cvd_usd": null,
+        "taker_ratio": null,
+        "missing_intervals": [
+          "2026-12-19T01:45:00Z",
+          "2026-12-19T01:50:00Z",
+          "2026-12-19T01:55:00Z"
+        ]
       },
       "60m": {
-        "coverage": "complete",
-        "intervals": 12,
+        "coverage": "incomplete",
+        "intervals": 0,
         "expected": 12,
-        "buy_usd": 8705393.37,
-        "sell_usd": 8277886.67,
-        "cvd_usd": 427506.7,
-        "taker_ratio": 1.05164,
-        "missing_intervals": []
+        "buy_usd": null,
+        "sell_usd": null,
+        "cvd_usd": null,
+        "taker_ratio": null,
+        "missing_intervals": [
+          "2026-12-19T01:00:00Z",
+          "2026-12-19T01:05:00Z",
+          "2026-12-19T01:10:00Z",
+          "2026-12-19T01:15:00Z",
+          "2026-12-19T01:20:00Z",
+          "2026-12-19T01:25:00Z",
+          "2026-12-19T01:30:00Z",
+          "2026-12-19T01:35:00Z",
+          "2026-12-19T01:40:00Z",
+          "2026-12-19T01:45:00Z",
+          "2026-12-19T01:50:00Z",
+          "2026-12-19T01:55:00Z"
+        ]
       }
     }
   },
   "last_intervals": [
     {
       "exchange": "binance",
-      "start_utc": "2026-12-18T23:05:00Z",
-      "end_utc": "2026-12-18T23:10:00Z",
-      "buy_usd": 1587471.61,
-      "sell_usd": 655823.09,
-      "cvd_usd": 931648.52,
-      "taker_ratio": 2.42058,
-      "trades": 5218,
+      "start_utc": "2026-12-19T01:55:00Z",
+      "end_utc": "2026-12-19T02:00:00Z",
+      "buy_usd": 1972915.2,
+      "sell_usd": 1530557.2,
+      "cvd_usd": 442358.0,
+      "taker_ratio": 1.28902,
+      "trades": 29683,
       "coverage": "complete",
       "reason": "1m closed candle taker quote volumes"
     },
     {
       "exchange": "coinbase",
-      "start_utc": "2026-12-18T23:05:00Z",
-      "end_utc": "2026-12-18T23:10:00Z",
-      "buy_usd": 565243.09,
-      "sell_usd": 296338.09,
-      "cvd_usd": 268905.0,
-      "taker_ratio": 1.90743,
-      "trades": 4450,
-      "coverage": "complete",
-      "reason": ""
+      "start_utc": "2026-12-19T01:55:00Z",
+      "end_utc": "2026-12-19T02:00:00Z",
+      "buy_usd": null,
+      "sell_usd": null,
+      "cvd_usd": null,
+      "taker_ratio": null,
+      "trades": 0,
+      "coverage": "unavailable",
+      "reason": "retry would exceed collector deadline"
     }
   ],
   "warnings": [
@@ -80,7 +97,7 @@
     "Binance legacy *_usd fields are USDT amounts, not converted USD. Do not add Binance and Coinbase notionals without an exchange rate."
   ],
   "errors": {
-    "coinbase": "pagination limit reached"
+    "coinbase": "retry would exceed collector deadline"
   },
   "market_units": {
     "binance": {
@@ -97,8 +114,8 @@
     }
   },
   "cross_exchange_notional_aggregation": "disabled",
-  "collection_started_utc": "2026-12-18T23:10:37.258000Z",
-  "backfill_start_utc": "2026-12-18T17:10:00Z",
+  "collection_started_utc": "2026-12-19T02:03:06.714000Z",
+  "backfill_start_utc": "2026-12-18T20:00:00Z",
   "source_audit": {
     "data-api.binance.vision": {
       "requests": 1,
@@ -110,20 +127,8 @@
       "quote_currency": "USDT"
     },
     "api.exchange.coinbase.com": {
-      "requests": 200,
-      "retries": 0
-    },
-    "coinbase": {
-      "pages": 200,
-      "page_limit": 200,
-      "unique_trades": 200000,
-      "duplicate_trades": 0,
-      "trade_id_gaps": 0,
-      "newest_trade_utc": "2026-12-18T23:10:34.760000Z",
-      "oldest_trade_utc": "2026-12-18T20:19:40.087000Z",
-      "snapshot_covers_end": true,
-      "stop_reason": "pagination limit reached",
-      "quote_currency": "USD"
+      "requests": 143,
+      "retries": 26
     }
   },
   "history_quality": {
@@ -237,7 +242,7 @@
     },
     "coinbase": {
       "coverage": "incomplete",
-      "missing_count": 10301,
+      "missing_count": 10335,
       "missing_intervals": [
         "2026-10-10T17:45:00Z",
         "2026-10-10T17:50:00Z",
@@ -341,24 +346,41 @@
         "2026-10-11T02:00:00Z"
       ],
       "missing_list_truncated": true,
-      "outside_backfill_horizon": 10293
+      "outside_backfill_horizon": 10297
     }
   },
   "collection_mode": "scheduled",
-  "request_id": "50407979025",
-  "collection_run_id": "50407979025",
+  "request_id": "50429078655",
+  "collection_run_id": "50429078655",
   "data_age_seconds": 0,
-  "market_data_age_seconds": 261.033,
+  "market_data_age_seconds": 607.201,
   "stale_after_seconds": 900,
-  "quality_evaluated_utc": "2026-12-18T23:14:21.033000Z",
+  "quality_evaluated_utc": "2026-12-19T02:10:07.201000Z",
   "missing_intervals": {
     "binance": {
       "15m": [],
       "60m": []
     },
     "coinbase": {
-      "15m": [],
-      "60m": []
+      "15m": [
+        "2026-12-19T01:45:00Z",
+        "2026-12-19T01:50:00Z",
+        "2026-12-19T01:55:00Z"
+      ],
+      "60m": [
+        "2026-12-19T01:00:00Z",
+        "2026-12-19T01:05:00Z",
+        "2026-12-19T01:10:00Z",
+        "2026-12-19T01:15:00Z",
+        "2026-12-19T01:20:00Z",
+        "2026-12-19T01:25:00Z",
+        "2026-12-19T01:30:00Z",
+        "2026-12-19T01:35:00Z",
+        "2026-12-19T01:40:00Z",
+        "2026-12-19T01:45:00Z",
+        "2026-12-19T01:50:00Z",
+        "2026-12-19T01:55:00Z"
+      ]
     }
   },
   "quality_status": "incomplete",
