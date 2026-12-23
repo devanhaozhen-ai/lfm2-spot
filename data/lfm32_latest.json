@@ -2,21 +2,21 @@
   "schema_version": "3.2",
   "phase": 1,
   "collection_type": "bounded_rest_polling_not_realtime",
-  "generated_utc": "2026-12-23T10:58:21.553000Z",
-  "collection_started_utc": "2026-12-23T10:57:37.583000Z",
-  "window_start_utc": "2026-12-23T09:55:00Z",
-  "window_end_utc": "2026-12-23T10:55:00Z",
+  "generated_utc": "2026-12-23T17:50:35.192000Z",
+  "collection_started_utc": "2026-12-23T17:48:47.060000Z",
+  "window_start_utc": "2026-12-23T16:45:00Z",
+  "window_end_utc": "2026-12-23T17:45:00Z",
   "collection_mode": "scheduled",
-  "collection_run_id": "51315052081",
-  "request_id": "51315052081",
+  "collection_run_id": "51398754256",
+  "request_id": "51398754256",
   "markets": {
     "binance": {
       "exchange": "binance",
       "symbol": "BTCUSDT",
       "quote_currency": "USDT",
       "amount_conversion": "none; thresholds are native quote units, USDT is not assumed USD",
-      "latest_price": "47242.78000000",
-      "latest_trade_utc": "2026-12-23T10:55:00.751000Z",
+      "latest_price": "47036.13000000",
+      "latest_trade_utc": "2026-12-23T17:45:55.125000Z",
       "trade_kind": "aggregate_trade_same_taker_order_price_time",
       "statistical_contract": {
         "large_record_basis": "aggregate_group",
@@ -26,28 +26,914 @@
       },
       "windows": {
         "5m": {
-          "start_utc": "2026-12-23T10:50:00Z",
-          "end_utc": "2026-12-23T10:55:00Z",
+          "start_utc": "2026-12-23T17:40:00Z",
+          "end_utc": "2026-12-23T17:45:00Z",
           "coverage": "complete",
           "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-          "buy_quote": 501508.8968799,
-          "sell_quote": 1365550.3487192,
-          "large_buy_quote": 217402.0633855,
-          "large_sell_quote": 479428.907608,
-          "large_net_quote": -262026.8442225,
-          "cvd_quote": -864041.4518393,
-          "large_share": 0.3732238131360966,
-          "trade_count": 1443,
-          "large_count": 3,
+          "buy_quote": 915664.719407,
+          "sell_quote": 857918.2121617,
+          "large_buy_quote": 0.0,
+          "large_sell_quote": 0.0,
+          "large_net_quote": 0.0,
+          "cvd_quote": 57746.5072453,
+          "large_share": 0.0,
+          "trade_count": 4042,
+          "large_count": 0,
+          "large_buy_count": 0,
+          "large_sell_count": 0,
+          "tiers": [
+            {
+              "min_inclusive_quote": 100000.0,
+              "max_exclusive_quote": 500000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 500000.0,
+              "max_exclusive_quote": 1000000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 1000000.0,
+              "max_exclusive_quote": 5000000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 5000000.0,
+              "max_exclusive_quote": null,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            }
+          ],
+          "consecutive_events": [],
+          "large_cvd_series": [
+            {
+              "end_utc": "2026-12-23T17:45:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": 0.0
+            }
+          ],
+          "record_count": 4042,
+          "underlying_match_count": 16680,
+          "large_record_count": 0,
+          "large_individual_match_count": null,
+          "unique_taker_order_count": null,
+          "large_amount_basis": "aggregate_group_notional",
+          "large_cvd_anchor_utc": "2026-12-23T17:40:00Z",
+          "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
+          "large_threshold_quote": 100000.0,
+          "first_trade_id": 4179924951,
+          "last_trade_id": 4179928992,
+          "price_change_pct": 0.1318022651093827,
+          "volume_btc": 37.73904
+        },
+        "15m": {
+          "start_utc": "2026-12-23T17:30:00Z",
+          "end_utc": "2026-12-23T17:45:00Z",
+          "coverage": "complete",
+          "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
+          "buy_quote": 2823558.7550431,
+          "sell_quote": 3542142.3596764,
+          "large_buy_quote": 132106.893678,
+          "large_sell_quote": 105952.230327,
+          "large_net_quote": 26154.663351,
+          "cvd_quote": -718583.6046333,
+          "large_share": 0.03739715700043355,
+          "trade_count": 13074,
+          "large_count": 2,
           "large_buy_count": 1,
+          "large_sell_count": 1,
+          "tiers": [
+            {
+              "min_inclusive_quote": 100000.0,
+              "max_exclusive_quote": 500000.0,
+              "buy_quote": 132106.893678,
+              "sell_quote": 105952.230327,
+              "buy_count": 1,
+              "sell_count": 1
+            },
+            {
+              "min_inclusive_quote": 500000.0,
+              "max_exclusive_quote": 1000000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 1000000.0,
+              "max_exclusive_quote": 5000000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 5000000.0,
+              "max_exclusive_quote": null,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            }
+          ],
+          "consecutive_events": [],
+          "large_cvd_series": [
+            {
+              "end_utc": "2026-12-23T17:35:00Z",
+              "net_quote": -105952.230327,
+              "cumulative_quote": -105952.230327
+            },
+            {
+              "end_utc": "2026-12-23T17:40:00Z",
+              "net_quote": 132106.893678,
+              "cumulative_quote": 26154.663351
+            },
+            {
+              "end_utc": "2026-12-23T17:45:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": 26154.663351
+            }
+          ],
+          "record_count": 13074,
+          "underlying_match_count": 53380,
+          "large_record_count": 2,
+          "large_individual_match_count": null,
+          "unique_taker_order_count": null,
+          "large_amount_basis": "aggregate_group_notional",
+          "large_cvd_anchor_utc": "2026-12-23T17:30:00Z",
+          "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
+          "large_threshold_quote": 100000.0,
+          "first_trade_id": 4179915919,
+          "last_trade_id": 4179928992,
+          "price_change_pct": 0.2825847253365976,
+          "volume_btc": 135.73981
+        },
+        "60m": {
+          "start_utc": "2026-12-23T16:45:00Z",
+          "end_utc": "2026-12-23T17:45:00Z",
+          "coverage": "complete",
+          "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
+          "buy_quote": 16957643.5205172,
+          "sell_quote": 30353574.7116384,
+          "large_buy_quote": 1397684.5518646,
+          "large_sell_quote": 3425571.3515763,
+          "large_net_quote": -2027886.7997117,
+          "cvd_quote": -13395931.1911212,
+          "large_share": 0.10194740451985909,
+          "trade_count": 53510,
+          "large_count": 28,
+          "large_buy_count": 9,
+          "large_sell_count": 19,
+          "tiers": [
+            {
+              "min_inclusive_quote": 100000.0,
+              "max_exclusive_quote": 500000.0,
+              "buy_quote": 1397684.5518646,
+              "sell_quote": 3425571.3515762994,
+              "buy_count": 9,
+              "sell_count": 19
+            },
+            {
+              "min_inclusive_quote": 500000.0,
+              "max_exclusive_quote": 1000000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 1000000.0,
+              "max_exclusive_quote": 5000000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 5000000.0,
+              "max_exclusive_quote": null,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            }
+          ],
+          "consecutive_events": [
+            {
+              "taker_side": "sell",
+              "start_utc": "2026-12-23T17:26:15.511000Z",
+              "end_utc": "2026-12-23T17:26:15.512000Z",
+              "record_count": 3,
+              "notional_quote": 502383.0,
+              "first_id": 4179913208,
+              "last_id": 4179913210
+            }
+          ],
+          "large_cvd_series": [
+            {
+              "end_utc": "2026-12-23T16:50:00Z",
+              "net_quote": 141425.4002567,
+              "cumulative_quote": 141425.4002567
+            },
+            {
+              "end_utc": "2026-12-23T16:55:00Z",
+              "net_quote": -250385.7565579,
+              "cumulative_quote": -108960.3563012
+            },
+            {
+              "end_utc": "2026-12-23T17:00:00Z",
+              "net_quote": -418061.0256453,
+              "cumulative_quote": -527021.3819465
+            },
+            {
+              "end_utc": "2026-12-23T17:05:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": -527021.3819465
+            },
+            {
+              "end_utc": "2026-12-23T17:10:00Z",
+              "net_quote": 140601.96,
+              "cumulative_quote": -386419.4219465
+            },
+            {
+              "end_utc": "2026-12-23T17:15:00Z",
+              "net_quote": 107013.2909832,
+              "cumulative_quote": -279406.1309633
+            },
+            {
+              "end_utc": "2026-12-23T17:20:00Z",
+              "net_quote": 72621.8768052,
+              "cumulative_quote": -206784.2541581
+            },
+            {
+              "end_utc": "2026-12-23T17:25:00Z",
+              "net_quote": -240092.1698363,
+              "cumulative_quote": -446876.4239944
+            },
+            {
+              "end_utc": "2026-12-23T17:30:00Z",
+              "net_quote": -1607165.0390683,
+              "cumulative_quote": -2054041.4630627
+            },
+            {
+              "end_utc": "2026-12-23T17:35:00Z",
+              "net_quote": -105952.230327,
+              "cumulative_quote": -2159993.6933897
+            },
+            {
+              "end_utc": "2026-12-23T17:40:00Z",
+              "net_quote": 132106.893678,
+              "cumulative_quote": -2027886.7997117
+            },
+            {
+              "end_utc": "2026-12-23T17:45:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": -2027886.7997117
+            }
+          ],
+          "record_count": 53510,
+          "underlying_match_count": 201447,
+          "large_record_count": 28,
+          "large_individual_match_count": null,
+          "unique_taker_order_count": null,
+          "large_amount_basis": "aggregate_group_notional",
+          "large_cvd_anchor_utc": "2026-12-23T16:45:00Z",
+          "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
+          "large_threshold_quote": 100000.0,
+          "first_trade_id": 4179875483,
+          "last_trade_id": 4179928992,
+          "price_change_pct": 0.5323732000438393,
+          "volume_btc": 1009.09635
+        }
+      },
+      "dynamic": {
+        "quantile": 0.99,
+        "threshold_quote": 15045.5186776,
+        "sample_count": 53510,
+        "calibration_start_utc": "2026-12-23T16:45:00Z",
+        "calibration_end_utc": "2026-12-23T17:45:00Z",
+        "method": "nearest-rank empirical quantile of same-window feed records; descriptive in-sample, not predictive",
+        "windows": {
+          "5m": {
+            "start_utc": "2026-12-23T17:40:00Z",
+            "end_utc": "2026-12-23T17:45:00Z",
+            "coverage": "complete",
+            "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
+            "buy_quote": 915664.719407,
+            "sell_quote": 857918.2121617,
+            "large_buy_quote": 548303.2200799,
+            "large_sell_quote": 417408.4588017,
+            "large_net_quote": 130894.7612782,
+            "cvd_quote": 57746.5072453,
+            "large_share": 0.544497616487235,
+            "trade_count": 4042,
+            "large_count": 31,
+            "large_buy_count": 17,
+            "large_sell_count": 14,
+            "tiers": [
+              {
+                "min_inclusive_quote": 100000.0,
+                "max_exclusive_quote": 500000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 500000.0,
+                "max_exclusive_quote": 1000000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 1000000.0,
+                "max_exclusive_quote": 5000000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 5000000.0,
+                "max_exclusive_quote": null,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              }
+            ],
+            "consecutive_events": [],
+            "large_cvd_series": [
+              {
+                "end_utc": "2026-12-23T17:45:00Z",
+                "net_quote": 130894.7612782,
+                "cumulative_quote": 130894.7612782
+              }
+            ],
+            "record_count": 4042,
+            "underlying_match_count": 16680,
+            "large_record_count": 31,
+            "large_individual_match_count": null,
+            "unique_taker_order_count": null,
+            "large_amount_basis": "aggregate_group_notional",
+            "large_cvd_anchor_utc": "2026-12-23T17:40:00Z",
+            "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
+            "large_threshold_quote": 15045.5186776,
+            "first_trade_id": 4179924951,
+            "last_trade_id": 4179928992,
+            "price_change_pct": 0.1318022651093827,
+            "volume_btc": 37.73904
+          },
+          "15m": {
+            "start_utc": "2026-12-23T17:30:00Z",
+            "end_utc": "2026-12-23T17:45:00Z",
+            "coverage": "complete",
+            "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
+            "buy_quote": 2823558.7550431,
+            "sell_quote": 3542142.3596764,
+            "large_buy_quote": 1425248.2271394,
+            "large_sell_quote": 1703749.1783977,
+            "large_net_quote": -278500.9512583,
+            "cvd_quote": -718583.6046333,
+            "large_share": 0.4915401067608838,
+            "trade_count": 13074,
+            "large_count": 99,
+            "large_buy_count": 41,
+            "large_sell_count": 58,
+            "tiers": [
+              {
+                "min_inclusive_quote": 100000.0,
+                "max_exclusive_quote": 500000.0,
+                "buy_quote": 132106.893678,
+                "sell_quote": 105952.230327,
+                "buy_count": 1,
+                "sell_count": 1
+              },
+              {
+                "min_inclusive_quote": 500000.0,
+                "max_exclusive_quote": 1000000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 1000000.0,
+                "max_exclusive_quote": 5000000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 5000000.0,
+                "max_exclusive_quote": null,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              }
+            ],
+            "consecutive_events": [
+              {
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T17:31:43.423000Z",
+                "end_utc": "2026-12-23T17:31:43.423000Z",
+                "record_count": 3,
+                "notional_quote": 52431.7635576,
+                "first_id": 4179917579,
+                "last_id": 4179917581
+              }
+            ],
+            "large_cvd_series": [
+              {
+                "end_utc": "2026-12-23T17:35:00Z",
+                "net_quote": -660042.5149139,
+                "cumulative_quote": -660042.5149139
+              },
+              {
+                "end_utc": "2026-12-23T17:40:00Z",
+                "net_quote": 250646.8023774,
+                "cumulative_quote": -409395.7125365
+              },
+              {
+                "end_utc": "2026-12-23T17:45:00Z",
+                "net_quote": 130894.7612782,
+                "cumulative_quote": -278500.9512583
+              }
+            ],
+            "record_count": 13074,
+            "underlying_match_count": 53380,
+            "large_record_count": 99,
+            "large_individual_match_count": null,
+            "unique_taker_order_count": null,
+            "large_amount_basis": "aggregate_group_notional",
+            "large_cvd_anchor_utc": "2026-12-23T17:30:00Z",
+            "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
+            "large_threshold_quote": 15045.5186776,
+            "first_trade_id": 4179915919,
+            "last_trade_id": 4179928992,
+            "price_change_pct": 0.2825847253365976,
+            "volume_btc": 135.73981
+          },
+          "60m": {
+            "start_utc": "2026-12-23T16:45:00Z",
+            "end_utc": "2026-12-23T17:45:00Z",
+            "coverage": "complete",
+            "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
+            "buy_quote": 16957643.5205172,
+            "sell_quote": 30353574.7116384,
+            "large_buy_quote": 8868558.072386,
+            "large_sell_quote": 13110369.9584949,
+            "large_net_quote": -4241811.8861089,
+            "cvd_quote": -13395931.1911212,
+            "large_share": 0.46456060216058176,
+            "trade_count": 53510,
+            "large_count": 536,
+            "large_buy_count": 213,
+            "large_sell_count": 323,
+            "tiers": [
+              {
+                "min_inclusive_quote": 100000.0,
+                "max_exclusive_quote": 500000.0,
+                "buy_quote": 1397684.5518646,
+                "sell_quote": 3425571.3515762994,
+                "buy_count": 9,
+                "sell_count": 19
+              },
+              {
+                "min_inclusive_quote": 500000.0,
+                "max_exclusive_quote": 1000000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 1000000.0,
+                "max_exclusive_quote": 5000000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 5000000.0,
+                "max_exclusive_quote": null,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              }
+            ],
+            "consecutive_events": [
+              {
+                "taker_side": "buy",
+                "start_utc": "2026-12-23T16:50:25.709000Z",
+                "end_utc": "2026-12-23T16:50:25.709000Z",
+                "record_count": 5,
+                "notional_quote": 171946.2757505,
+                "first_id": 4179880053,
+                "last_id": 4179880057
+              },
+              {
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T16:59:29.391000Z",
+                "end_utc": "2026-12-23T16:59:29.391000Z",
+                "record_count": 6,
+                "notional_quote": 357803.9952806,
+                "first_id": 4179887796,
+                "last_id": 4179887801
+              },
+              {
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T17:09:56.975000Z",
+                "end_utc": "2026-12-23T17:09:56.975000Z",
+                "record_count": 3,
+                "notional_quote": 65358.2394275,
+                "first_id": 4179898857,
+                "last_id": 4179898859
+              },
+              {
+                "taker_side": "buy",
+                "start_utc": "2026-12-23T17:16:49.097000Z",
+                "end_utc": "2026-12-23T17:16:49.097000Z",
+                "record_count": 3,
+                "notional_quote": 372414.2556334,
+                "first_id": 4179903593,
+                "last_id": 4179903595
+              },
+              {
+                "taker_side": "buy",
+                "start_utc": "2026-12-23T17:16:49.124000Z",
+                "end_utc": "2026-12-23T17:16:49.130000Z",
+                "record_count": 4,
+                "notional_quote": 71566.696845,
+                "first_id": 4179903786,
+                "last_id": 4179903789
+              },
+              {
+                "taker_side": "buy",
+                "start_utc": "2026-12-23T17:24:32.572000Z",
+                "end_utc": "2026-12-23T17:24:32.572000Z",
+                "record_count": 4,
+                "notional_quote": 76183.4062426,
+                "first_id": 4179910554,
+                "last_id": 4179910557
+              },
+              {
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T17:26:10.350000Z",
+                "end_utc": "2026-12-23T17:26:10.351000Z",
+                "record_count": 3,
+                "notional_quote": 151355.04,
+                "first_id": 4179913146,
+                "last_id": 4179913148
+              },
+              {
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T17:26:10.351000Z",
+                "end_utc": "2026-12-23T17:26:10.351000Z",
+                "record_count": 3,
+                "notional_quote": 50700.31,
+                "first_id": 4179913152,
+                "last_id": 4179913154
+              },
+              {
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T17:26:15.511000Z",
+                "end_utc": "2026-12-23T17:26:15.512000Z",
+                "record_count": 3,
+                "notional_quote": 502383.0,
+                "first_id": 4179913208,
+                "last_id": 4179913210
+              },
+              {
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T17:26:15.513000Z",
+                "end_utc": "2026-12-23T17:26:15.513000Z",
+                "record_count": 3,
+                "notional_quote": 551624.9,
+                "first_id": 4179913215,
+                "last_id": 4179913217
+              },
+              {
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T17:26:53.249000Z",
+                "end_utc": "2026-12-23T17:26:53.249000Z",
+                "record_count": 3,
+                "notional_quote": 157519.2323722,
+                "first_id": 4179913870,
+                "last_id": 4179913872
+              },
+              {
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T17:31:43.423000Z",
+                "end_utc": "2026-12-23T17:31:43.423000Z",
+                "record_count": 3,
+                "notional_quote": 52431.7635576,
+                "first_id": 4179917579,
+                "last_id": 4179917581
+              }
+            ],
+            "large_cvd_series": [
+              {
+                "end_utc": "2026-12-23T16:50:00Z",
+                "net_quote": 404181.0841525,
+                "cumulative_quote": 404181.0841525
+              },
+              {
+                "end_utc": "2026-12-23T16:55:00Z",
+                "net_quote": 212061.1853388,
+                "cumulative_quote": 616242.2694913
+              },
+              {
+                "end_utc": "2026-12-23T17:00:00Z",
+                "net_quote": -880627.1755105,
+                "cumulative_quote": -264384.9060192
+              },
+              {
+                "end_utc": "2026-12-23T17:05:00Z",
+                "net_quote": 274398.1085982,
+                "cumulative_quote": 10013.202579
+              },
+              {
+                "end_utc": "2026-12-23T17:10:00Z",
+                "net_quote": -214712.3896264,
+                "cumulative_quote": -204699.1870474
+              },
+              {
+                "end_utc": "2026-12-23T17:15:00Z",
+                "net_quote": -884784.320556,
+                "cumulative_quote": -1089483.5076034
+              },
+              {
+                "end_utc": "2026-12-23T17:20:00Z",
+                "net_quote": 108200.2301985,
+                "cumulative_quote": -981283.2774049
+              },
+              {
+                "end_utc": "2026-12-23T17:25:00Z",
+                "net_quote": -648820.7982221,
+                "cumulative_quote": -1630104.075627
+              },
+              {
+                "end_utc": "2026-12-23T17:30:00Z",
+                "net_quote": -2333206.8592236,
+                "cumulative_quote": -3963310.9348506
+              },
+              {
+                "end_utc": "2026-12-23T17:35:00Z",
+                "net_quote": -660042.5149139,
+                "cumulative_quote": -4623353.4497645
+              },
+              {
+                "end_utc": "2026-12-23T17:40:00Z",
+                "net_quote": 250646.8023774,
+                "cumulative_quote": -4372706.6473871
+              },
+              {
+                "end_utc": "2026-12-23T17:45:00Z",
+                "net_quote": 130894.7612782,
+                "cumulative_quote": -4241811.8861089
+              }
+            ],
+            "record_count": 53510,
+            "underlying_match_count": 201447,
+            "large_record_count": 536,
+            "large_individual_match_count": null,
+            "unique_taker_order_count": null,
+            "large_amount_basis": "aggregate_group_notional",
+            "large_cvd_anchor_utc": "2026-12-23T16:45:00Z",
+            "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
+            "large_threshold_quote": 15045.5186776,
+            "first_trade_id": 4179875483,
+            "last_trade_id": 4179928992,
+            "price_change_pct": 0.5323732000438393,
+            "volume_btc": 1009.09635
+          }
+        }
+      },
+      "coverage_proof": {
+        "coverage": "complete",
+        "reason": "temporal_brackets_reached",
+        "id_gaps": 0,
+        "fill_id_gaps": false,
+        "reversed_time": false,
+        "pages": 55,
+        "oldest_ms": 1798044240196,
+        "newest_ms": 1798047955125,
+        "requested_start_utc": "2026-12-23T16:45:00Z",
+        "requested_end_utc": "2026-12-23T17:45:00Z"
+      },
+      "latest_trade_age_seconds": 280.072,
+      "monitoring_eligible": true
+    },
+    "coinbase": {
+      "exchange": "coinbase",
+      "symbol": "BTC-USD",
+      "quote_currency": "USD",
+      "amount_conversion": "none; thresholds are native quote units, USDT is not assumed USD",
+      "latest_price": "47008.56000000",
+      "latest_trade_utc": "2026-12-23T17:49:40.638000Z",
+      "trade_kind": "individual_match",
+      "statistical_contract": {
+        "large_record_basis": "individual_match",
+        "large_records_comparable_across_exchanges": false,
+        "unique_taker_order_count": null,
+        "institutional_identity_known": false
+      },
+      "windows": {
+        "5m": {
+          "start_utc": "2026-12-23T17:40:00Z",
+          "end_utc": "2026-12-23T17:45:00Z",
+          "coverage": "complete",
+          "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
+          "buy_quote": 926833.9134272824,
+          "sell_quote": 1195641.067506446,
+          "large_buy_quote": 0.0,
+          "large_sell_quote": 0.0,
+          "large_net_quote": 0.0,
+          "cvd_quote": -268807.1540791638,
+          "large_share": 0.0,
+          "trade_count": 5596,
+          "large_count": 0,
+          "large_buy_count": 0,
+          "large_sell_count": 0,
+          "tiers": [
+            {
+              "min_inclusive_quote": 100000.0,
+              "max_exclusive_quote": 500000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 500000.0,
+              "max_exclusive_quote": 1000000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 1000000.0,
+              "max_exclusive_quote": 5000000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 5000000.0,
+              "max_exclusive_quote": null,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            }
+          ],
+          "consecutive_events": [],
+          "large_cvd_series": [
+            {
+              "end_utc": "2026-12-23T17:45:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": 0.0
+            }
+          ],
+          "record_count": 5596,
+          "underlying_match_count": 5596,
+          "large_record_count": 0,
+          "large_individual_match_count": 0,
+          "unique_taker_order_count": null,
+          "large_amount_basis": "individual_match_notional",
+          "large_cvd_anchor_utc": "2026-12-23T17:40:00Z",
+          "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
+          "large_threshold_quote": 100000.0,
+          "first_trade_id": 1199276327,
+          "last_trade_id": 1199281922,
+          "price_change_pct": 0.12990795647348372,
+          "volume_btc": 45.2418896
+        },
+        "15m": {
+          "start_utc": "2026-12-23T17:30:00Z",
+          "end_utc": "2026-12-23T17:45:00Z",
+          "coverage": "complete",
+          "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
+          "buy_quote": 2364850.4063028176,
+          "sell_quote": 4455667.733699166,
+          "large_buy_quote": 0.0,
+          "large_sell_quote": 0.0,
+          "large_net_quote": 0.0,
+          "cvd_quote": -2090817.3273963488,
+          "large_share": 0.0,
+          "trade_count": 18790,
+          "large_count": 0,
+          "large_buy_count": 0,
+          "large_sell_count": 0,
+          "tiers": [
+            {
+              "min_inclusive_quote": 100000.0,
+              "max_exclusive_quote": 500000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 500000.0,
+              "max_exclusive_quote": 1000000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 1000000.0,
+              "max_exclusive_quote": 5000000.0,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            },
+            {
+              "min_inclusive_quote": 5000000.0,
+              "max_exclusive_quote": null,
+              "buy_quote": 0.0,
+              "sell_quote": 0.0,
+              "buy_count": 0,
+              "sell_count": 0
+            }
+          ],
+          "consecutive_events": [],
+          "large_cvd_series": [
+            {
+              "end_utc": "2026-12-23T17:35:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": 0.0
+            },
+            {
+              "end_utc": "2026-12-23T17:40:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": 0.0
+            },
+            {
+              "end_utc": "2026-12-23T17:45:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": 0.0
+            }
+          ],
+          "record_count": 18790,
+          "underlying_match_count": 18790,
+          "large_record_count": 0,
+          "large_individual_match_count": 0,
+          "unique_taker_order_count": null,
+          "large_amount_basis": "individual_match_notional",
+          "large_cvd_anchor_utc": "2026-12-23T17:30:00Z",
+          "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
+          "large_threshold_quote": 100000.0,
+          "first_trade_id": 1199263133,
+          "last_trade_id": 1199281922,
+          "price_change_pct": 0.2701012490289136,
+          "volume_btc": 145.62719203
+        },
+        "60m": {
+          "start_utc": "2026-12-23T16:45:00Z",
+          "end_utc": "2026-12-23T17:45:00Z",
+          "coverage": "complete",
+          "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
+          "buy_quote": 12213562.493621496,
+          "sell_quote": 13969843.35532218,
+          "large_buy_quote": 623184.7465244118,
+          "large_sell_quote": 778178.0474315905,
+          "large_net_quote": -154993.3009071787,
+          "cvd_quote": -1756280.8617006834,
+          "large_share": 0.053521027861718674,
+          "trade_count": 52911,
+          "large_count": 5,
+          "large_buy_count": 3,
           "large_sell_count": 2,
           "tiers": [
             {
               "min_inclusive_quote": 100000.0,
               "max_exclusive_quote": 500000.0,
-              "buy_quote": 217402.0633855,
-              "sell_quote": 479428.907608,
-              "buy_count": 1,
+              "buy_quote": 623184.7465244118,
+              "sell_quote": 778178.0474315905,
+              "buy_count": 3,
               "sell_count": 2
             },
             {
@@ -78,266 +964,266 @@
           "consecutive_events": [],
           "large_cvd_series": [
             {
-              "end_utc": "2026-12-23T10:55:00Z",
-              "net_quote": -262026.8442225,
-              "cumulative_quote": -262026.8442225
+              "end_utc": "2026-12-23T16:50:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": 0.0
+            },
+            {
+              "end_utc": "2026-12-23T16:55:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": 0.0
+            },
+            {
+              "end_utc": "2026-12-23T17:00:00Z",
+              "net_quote": -778178.0474315905,
+              "cumulative_quote": -778178.0474315905
+            },
+            {
+              "end_utc": "2026-12-23T17:05:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": -778178.0474315905
+            },
+            {
+              "end_utc": "2026-12-23T17:10:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": -778178.0474315905
+            },
+            {
+              "end_utc": "2026-12-23T17:15:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": -778178.0474315905
+            },
+            {
+              "end_utc": "2026-12-23T17:20:00Z",
+              "net_quote": 623184.7465244118,
+              "cumulative_quote": -154993.3009071787
+            },
+            {
+              "end_utc": "2026-12-23T17:25:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": -154993.3009071787
+            },
+            {
+              "end_utc": "2026-12-23T17:30:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": -154993.3009071787
+            },
+            {
+              "end_utc": "2026-12-23T17:35:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": -154993.3009071787
+            },
+            {
+              "end_utc": "2026-12-23T17:40:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": -154993.3009071787
+            },
+            {
+              "end_utc": "2026-12-23T17:45:00Z",
+              "net_quote": 0.0,
+              "cumulative_quote": -154993.3009071787
             }
           ],
-          "record_count": 1443,
-          "underlying_match_count": 3961,
-          "large_record_count": 3,
-          "large_individual_match_count": null,
+          "record_count": 52911,
+          "underlying_match_count": 52911,
+          "large_record_count": 5,
+          "large_individual_match_count": 5,
           "unique_taker_order_count": null,
-          "large_amount_basis": "aggregate_group_notional",
-          "large_cvd_anchor_utc": "2026-12-23T10:50:00Z",
+          "large_amount_basis": "individual_match_notional",
+          "large_cvd_anchor_utc": "2026-12-23T16:45:00Z",
           "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
           "large_threshold_quote": 100000.0,
-          "first_trade_id": 4179484492,
-          "last_trade_id": 4179485934,
-          "price_change_pct": -0.0641524192103605,
-          "volume_btc": 39.49494
-        },
-        "15m": {
-          "start_utc": "2026-12-23T10:40:00Z",
-          "end_utc": "2026-12-23T10:55:00Z",
-          "coverage": "complete",
-          "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-          "buy_quote": 1739181.1753236,
-          "sell_quote": 2894795.9588109,
-          "large_buy_quote": 328561.9164891,
-          "large_sell_quote": 950764.2685648,
-          "large_net_quote": -622202.3520757,
-          "cvd_quote": -1155614.7834873,
-          "large_share": 0.27607520452144896,
-          "trade_count": 5432,
-          "large_count": 7,
-          "large_buy_count": 2,
-          "large_sell_count": 5,
-          "tiers": [
-            {
-              "min_inclusive_quote": 100000.0,
-              "max_exclusive_quote": 500000.0,
-              "buy_quote": 328561.91648909997,
-              "sell_quote": 950764.2685648,
-              "buy_count": 2,
-              "sell_count": 5
-            },
-            {
-              "min_inclusive_quote": 500000.0,
-              "max_exclusive_quote": 1000000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 1000000.0,
-              "max_exclusive_quote": 5000000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 5000000.0,
-              "max_exclusive_quote": null,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            }
-          ],
-          "consecutive_events": [],
-          "large_cvd_series": [
-            {
-              "end_utc": "2026-12-23T10:45:00Z",
-              "net_quote": -327583.1773312,
-              "cumulative_quote": -327583.1773312
-            },
-            {
-              "end_utc": "2026-12-23T10:50:00Z",
-              "net_quote": -32592.330522,
-              "cumulative_quote": -360175.5078532
-            },
-            {
-              "end_utc": "2026-12-23T10:55:00Z",
-              "net_quote": -262026.8442225,
-              "cumulative_quote": -622202.3520757
-            }
-          ],
-          "record_count": 5432,
-          "underlying_match_count": 18648,
-          "large_record_count": 7,
-          "large_individual_match_count": null,
-          "unique_taker_order_count": null,
-          "large_amount_basis": "aggregate_group_notional",
-          "large_cvd_anchor_utc": "2026-12-23T10:40:00Z",
-          "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-          "large_threshold_quote": 100000.0,
-          "first_trade_id": 4179480503,
-          "last_trade_id": 4179485934,
-          "price_change_pct": -0.04311577707408467,
-          "volume_btc": 98.02249
-        },
-        "60m": {
-          "start_utc": "2026-12-23T09:55:00Z",
-          "end_utc": "2026-12-23T10:55:00Z",
-          "coverage": "complete",
-          "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-          "buy_quote": 13334270.5050753,
-          "sell_quote": 10818233.0436312,
-          "large_buy_quote": 1819340.1532023,
-          "large_sell_quote": 1507627.3312074,
-          "large_net_quote": 311712.8219949,
-          "cvd_quote": 2516037.4614441,
-          "large_share": 0.13774834884923876,
-          "trade_count": 32387,
-          "large_count": 19,
-          "large_buy_count": 10,
-          "large_sell_count": 9,
-          "tiers": [
-            {
-              "min_inclusive_quote": 100000.0,
-              "max_exclusive_quote": 500000.0,
-              "buy_quote": 1819340.1532023,
-              "sell_quote": 1507627.3312073997,
-              "buy_count": 10,
-              "sell_count": 9
-            },
-            {
-              "min_inclusive_quote": 500000.0,
-              "max_exclusive_quote": 1000000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 1000000.0,
-              "max_exclusive_quote": 5000000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 5000000.0,
-              "max_exclusive_quote": null,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            }
-          ],
-          "consecutive_events": [],
-          "large_cvd_series": [
-            {
-              "end_utc": "2026-12-23T10:00:00Z",
-              "net_quote": 127854.4261509,
-              "cumulative_quote": 127854.4261509
-            },
-            {
-              "end_utc": "2026-12-23T10:05:00Z",
-              "net_quote": 484815.7066841,
-              "cumulative_quote": 612670.132835
-            },
-            {
-              "end_utc": "2026-12-23T10:10:00Z",
-              "net_quote": 611083.9471943,
-              "cumulative_quote": 1223754.0800293
-            },
-            {
-              "end_utc": "2026-12-23T10:15:00Z",
-              "net_quote": 101965.4210568,
-              "cumulative_quote": 1325719.5010861
-            },
-            {
-              "end_utc": "2026-12-23T10:20:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 1325719.5010861
-            },
-            {
-              "end_utc": "2026-12-23T10:25:00Z",
-              "net_quote": -275122.9853441,
-              "cumulative_quote": 1050596.515742
-            },
-            {
-              "end_utc": "2026-12-23T10:30:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 1050596.515742
-            },
-            {
-              "end_utc": "2026-12-23T10:35:00Z",
-              "net_quote": -116681.3416714,
-              "cumulative_quote": 933915.1740706
-            },
-            {
-              "end_utc": "2026-12-23T10:40:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 933915.1740706
-            },
-            {
-              "end_utc": "2026-12-23T10:45:00Z",
-              "net_quote": -327583.1773312,
-              "cumulative_quote": 606331.9967394
-            },
-            {
-              "end_utc": "2026-12-23T10:50:00Z",
-              "net_quote": -32592.330522,
-              "cumulative_quote": 573739.6662174
-            },
-            {
-              "end_utc": "2026-12-23T10:55:00Z",
-              "net_quote": -262026.8442225,
-              "cumulative_quote": 311712.8219949
-            }
-          ],
-          "record_count": 32387,
-          "underlying_match_count": 122150,
-          "large_record_count": 19,
-          "large_individual_match_count": null,
-          "unique_taker_order_count": null,
-          "large_amount_basis": "aggregate_group_notional",
-          "large_cvd_anchor_utc": "2026-12-23T09:55:00Z",
-          "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-          "large_threshold_quote": 100000.0,
-          "first_trade_id": 4179453548,
-          "last_trade_id": 4179485934,
-          "price_change_pct": 0.18492174275542939,
-          "volume_btc": 511.30788
+          "first_trade_id": 1199229012,
+          "last_trade_id": 1199281922,
+          "price_change_pct": 0.5261804620582345,
+          "volume_btc": 559.35229411
         }
       },
       "dynamic": {
         "quantile": 0.99,
-        "threshold_quote": 15275.4306384,
-        "sample_count": 32387,
-        "calibration_start_utc": "2026-12-23T09:55:00Z",
-        "calibration_end_utc": "2026-12-23T10:55:00Z",
+        "threshold_quote": 10634.114618288,
+        "sample_count": 52911,
+        "calibration_start_utc": "2026-12-23T16:45:00Z",
+        "calibration_end_utc": "2026-12-23T17:45:00Z",
         "method": "nearest-rank empirical quantile of same-window feed records; descriptive in-sample, not predictive",
         "windows": {
           "5m": {
-            "start_utc": "2026-12-23T10:50:00Z",
-            "end_utc": "2026-12-23T10:55:00Z",
+            "start_utc": "2026-12-23T17:40:00Z",
+            "end_utc": "2026-12-23T17:45:00Z",
             "coverage": "complete",
             "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-            "buy_quote": 501508.8968799,
-            "sell_quote": 1365550.3487192,
-            "large_buy_quote": 323056.400798,
-            "large_sell_quote": 1021236.0002076,
-            "large_net_quote": -698179.5994096,
-            "cvd_quote": -864041.4518393,
-            "large_share": 0.7200052189957394,
-            "trade_count": 1443,
-            "large_count": 19,
-            "large_buy_count": 6,
-            "large_sell_count": 13,
+            "buy_quote": 926833.9134272824,
+            "sell_quote": 1195641.067506446,
+            "large_buy_quote": 402304.2581499661,
+            "large_sell_quote": 532686.3127623298,
+            "large_net_quote": -130382.0546123637,
+            "cvd_quote": -268807.1540791638,
+            "large_share": 0.4405190069665607,
+            "trade_count": 5596,
+            "large_count": 53,
+            "large_buy_count": 22,
+            "large_sell_count": 31,
             "tiers": [
               {
                 "min_inclusive_quote": 100000.0,
                 "max_exclusive_quote": 500000.0,
-                "buy_quote": 217402.0633855,
-                "sell_quote": 479428.907608,
-                "buy_count": 1,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 500000.0,
+                "max_exclusive_quote": 1000000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 1000000.0,
+                "max_exclusive_quote": 5000000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 5000000.0,
+                "max_exclusive_quote": null,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              }
+            ],
+            "consecutive_events": [],
+            "large_cvd_series": [
+              {
+                "end_utc": "2026-12-23T17:45:00Z",
+                "net_quote": -130382.0546123637,
+                "cumulative_quote": -130382.0546123637
+              }
+            ],
+            "record_count": 5596,
+            "underlying_match_count": 5596,
+            "large_record_count": 53,
+            "large_individual_match_count": 53,
+            "unique_taker_order_count": null,
+            "large_amount_basis": "individual_match_notional",
+            "large_cvd_anchor_utc": "2026-12-23T17:40:00Z",
+            "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
+            "large_threshold_quote": 10634.114618288,
+            "first_trade_id": 1199276327,
+            "last_trade_id": 1199281922,
+            "price_change_pct": 0.12990795647348372,
+            "volume_btc": 45.2418896
+          },
+          "15m": {
+            "start_utc": "2026-12-23T17:30:00Z",
+            "end_utc": "2026-12-23T17:45:00Z",
+            "coverage": "complete",
+            "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
+            "buy_quote": 2364850.4063028176,
+            "sell_quote": 4455667.733699166,
+            "large_buy_quote": 848053.2665120886,
+            "large_sell_quote": 1849334.0564488475,
+            "large_net_quote": -1001280.789936759,
+            "cvd_quote": -2090817.3273963488,
+            "large_share": 0.3954812915372074,
+            "trade_count": 18790,
+            "large_count": 156,
+            "large_buy_count": 47,
+            "large_sell_count": 109,
+            "tiers": [
+              {
+                "min_inclusive_quote": 100000.0,
+                "max_exclusive_quote": 500000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 500000.0,
+                "max_exclusive_quote": 1000000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 1000000.0,
+                "max_exclusive_quote": 5000000.0,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              },
+              {
+                "min_inclusive_quote": 5000000.0,
+                "max_exclusive_quote": null,
+                "buy_quote": 0.0,
+                "sell_quote": 0.0,
+                "buy_count": 0,
+                "sell_count": 0
+              }
+            ],
+            "consecutive_events": [],
+            "large_cvd_series": [
+              {
+                "end_utc": "2026-12-23T17:35:00Z",
+                "net_quote": -598432.4507183543,
+                "cumulative_quote": -598432.4507183543
+              },
+              {
+                "end_utc": "2026-12-23T17:40:00Z",
+                "net_quote": -272466.284606041,
+                "cumulative_quote": -870898.7353243954
+              },
+              {
+                "end_utc": "2026-12-23T17:45:00Z",
+                "net_quote": -130382.0546123637,
+                "cumulative_quote": -1001280.789936759
+              }
+            ],
+            "record_count": 18790,
+            "underlying_match_count": 18790,
+            "large_record_count": 156,
+            "large_individual_match_count": 156,
+            "unique_taker_order_count": null,
+            "large_amount_basis": "individual_match_notional",
+            "large_cvd_anchor_utc": "2026-12-23T17:30:00Z",
+            "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
+            "large_threshold_quote": 10634.114618288,
+            "first_trade_id": 1199263133,
+            "last_trade_id": 1199281922,
+            "price_change_pct": 0.2701012490289136,
+            "volume_btc": 145.62719203
+          },
+          "60m": {
+            "start_utc": "2026-12-23T16:45:00Z",
+            "end_utc": "2026-12-23T17:45:00Z",
+            "coverage": "complete",
+            "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
+            "buy_quote": 12213562.493621496,
+            "sell_quote": 13969843.35532218,
+            "large_buy_quote": 4924017.727333645,
+            "large_sell_quote": 6716074.214698121,
+            "large_net_quote": -1792056.4873644751,
+            "cvd_quote": -1756280.8617006834,
+            "large_share": 0.44455988686824577,
+            "trade_count": 52911,
+            "large_count": 530,
+            "large_buy_count": 232,
+            "large_sell_count": 298,
+            "tiers": [
+              {
+                "min_inclusive_quote": 100000.0,
+                "max_exclusive_quote": 500000.0,
+                "buy_quote": 623184.7465244118,
+                "sell_quote": 778178.0474315905,
+                "buy_count": 3,
                 "sell_count": 2
               },
               {
@@ -365,264 +1251,119 @@
                 "sell_count": 0
               }
             ],
-            "consecutive_events": [],
-            "large_cvd_series": [
-              {
-                "end_utc": "2026-12-23T10:55:00Z",
-                "net_quote": -698179.5994096,
-                "cumulative_quote": -698179.5994096
-              }
-            ],
-            "record_count": 1443,
-            "underlying_match_count": 3961,
-            "large_record_count": 19,
-            "large_individual_match_count": null,
-            "unique_taker_order_count": null,
-            "large_amount_basis": "aggregate_group_notional",
-            "large_cvd_anchor_utc": "2026-12-23T10:50:00Z",
-            "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-            "large_threshold_quote": 15275.4306384,
-            "first_trade_id": 4179484492,
-            "last_trade_id": 4179485934,
-            "price_change_pct": -0.0641524192103605,
-            "volume_btc": 39.49494
-          },
-          "15m": {
-            "start_utc": "2026-12-23T10:40:00Z",
-            "end_utc": "2026-12-23T10:55:00Z",
-            "coverage": "complete",
-            "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-            "buy_quote": 1739181.1753236,
-            "sell_quote": 2894795.9588109,
-            "large_buy_quote": 1005811.582485,
-            "large_sell_quote": 1949078.7421284,
-            "large_net_quote": -943267.1596434,
-            "cvd_quote": -1155614.7834873,
-            "large_share": 0.6376575108338968,
-            "trade_count": 5432,
-            "large_count": 55,
-            "large_buy_count": 24,
-            "large_sell_count": 31,
-            "tiers": [
-              {
-                "min_inclusive_quote": 100000.0,
-                "max_exclusive_quote": 500000.0,
-                "buy_quote": 328561.91648909997,
-                "sell_quote": 950764.2685648,
-                "buy_count": 2,
-                "sell_count": 5
-              },
-              {
-                "min_inclusive_quote": 500000.0,
-                "max_exclusive_quote": 1000000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 1000000.0,
-                "max_exclusive_quote": 5000000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 5000000.0,
-                "max_exclusive_quote": null,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              }
-            ],
-            "consecutive_events": [],
-            "large_cvd_series": [
-              {
-                "end_utc": "2026-12-23T10:45:00Z",
-                "net_quote": -366495.1968525,
-                "cumulative_quote": -366495.1968525
-              },
-              {
-                "end_utc": "2026-12-23T10:50:00Z",
-                "net_quote": 121407.6366187,
-                "cumulative_quote": -245087.5602338
-              },
-              {
-                "end_utc": "2026-12-23T10:55:00Z",
-                "net_quote": -698179.5994096,
-                "cumulative_quote": -943267.1596434
-              }
-            ],
-            "record_count": 5432,
-            "underlying_match_count": 18648,
-            "large_record_count": 55,
-            "large_individual_match_count": null,
-            "unique_taker_order_count": null,
-            "large_amount_basis": "aggregate_group_notional",
-            "large_cvd_anchor_utc": "2026-12-23T10:40:00Z",
-            "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-            "large_threshold_quote": 15275.4306384,
-            "first_trade_id": 4179480503,
-            "last_trade_id": 4179485934,
-            "price_change_pct": -0.04311577707408467,
-            "volume_btc": 98.02249
-          },
-          "60m": {
-            "start_utc": "2026-12-23T09:55:00Z",
-            "end_utc": "2026-12-23T10:55:00Z",
-            "coverage": "complete",
-            "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-            "buy_quote": 13334270.5050753,
-            "sell_quote": 10818233.0436312,
-            "large_buy_quote": 7952837.4903019,
-            "large_sell_quote": 5691949.4018598,
-            "large_net_quote": 2260888.0884421,
-            "cvd_quote": 2516037.4614441,
-            "large_share": 0.564942961902285,
-            "trade_count": 32387,
-            "large_count": 324,
-            "large_buy_count": 191,
-            "large_sell_count": 133,
-            "tiers": [
-              {
-                "min_inclusive_quote": 100000.0,
-                "max_exclusive_quote": 500000.0,
-                "buy_quote": 1819340.1532023,
-                "sell_quote": 1507627.3312073997,
-                "buy_count": 10,
-                "sell_count": 9
-              },
-              {
-                "min_inclusive_quote": 500000.0,
-                "max_exclusive_quote": 1000000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 1000000.0,
-                "max_exclusive_quote": 5000000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 5000000.0,
-                "max_exclusive_quote": null,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              }
-            ],
             "consecutive_events": [
               {
-                "taker_side": "buy",
-                "start_utc": "2026-12-23T10:01:00.213000Z",
-                "end_utc": "2026-12-23T10:01:00.257000Z",
-                "record_count": 4,
-                "notional_quote": 156854.07954,
-                "first_id": 4179457964,
-                "last_id": 4179457967
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T16:59:29.327000Z",
+                "end_utc": "2026-12-23T16:59:29.327000Z",
+                "record_count": 3,
+                "notional_quote": 86859.0174318029,
+                "first_id": 1199238905,
+                "last_id": 1199238907
               },
               {
-                "taker_side": "buy",
-                "start_utc": "2026-12-23T10:03:28.938000Z",
-                "end_utc": "2026-12-23T10:03:28.938000Z",
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T16:59:29.327000Z",
+                "end_utc": "2026-12-23T16:59:29.327000Z",
                 "record_count": 3,
-                "notional_quote": 156810.9890555,
-                "first_id": 4179460110,
-                "last_id": 4179460112
+                "notional_quote": 110247.9167973547,
+                "first_id": 1199238920,
+                "last_id": 1199238922
               },
               {
-                "taker_side": "buy",
-                "start_utc": "2026-12-23T10:08:28.344000Z",
-                "end_utc": "2026-12-23T10:08:28.344000Z",
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T16:59:29.327000Z",
+                "end_utc": "2026-12-23T16:59:29.327000Z",
                 "record_count": 3,
-                "notional_quote": 191693.0233414,
-                "first_id": 4179463822,
-                "last_id": 4179463824
+                "notional_quote": 66764.0597301039,
+                "first_id": 1199238937,
+                "last_id": 1199238939
+              },
+              {
+                "taker_side": "sell",
+                "start_utc": "2026-12-23T17:04:00.503000Z",
+                "end_utc": "2026-12-23T17:04:00.505000Z",
+                "record_count": 3,
+                "notional_quote": 39096.908603379,
+                "first_id": 1199242658,
+                "last_id": 1199242660
               }
             ],
             "large_cvd_series": [
               {
-                "end_utc": "2026-12-23T10:00:00Z",
-                "net_quote": 214091.2974705,
-                "cumulative_quote": 214091.2974705
+                "end_utc": "2026-12-23T16:50:00Z",
+                "net_quote": 22953.6594205459,
+                "cumulative_quote": 22953.6594205459
               },
               {
-                "end_utc": "2026-12-23T10:05:00Z",
-                "net_quote": 1157174.1519256,
-                "cumulative_quote": 1371265.4493961
+                "end_utc": "2026-12-23T16:55:00Z",
+                "net_quote": 63521.5764283378,
+                "cumulative_quote": 86475.2358488837
               },
               {
-                "end_utc": "2026-12-23T10:10:00Z",
-                "net_quote": 1632732.3640037,
-                "cumulative_quote": 3003997.8133998
+                "end_utc": "2026-12-23T17:00:00Z",
+                "net_quote": -1877181.18342156,
+                "cumulative_quote": -1790705.9475726765
               },
               {
-                "end_utc": "2026-12-23T10:15:00Z",
-                "net_quote": 41148.4909247,
-                "cumulative_quote": 3045146.3043245
+                "end_utc": "2026-12-23T17:05:00Z",
+                "net_quote": -756377.8134371027,
+                "cumulative_quote": -2547083.7610097793
               },
               {
-                "end_utc": "2026-12-23T10:20:00Z",
-                "net_quote": 45849.994834,
-                "cumulative_quote": 3090996.2991585
+                "end_utc": "2026-12-23T17:10:00Z",
+                "net_quote": -224643.825950009,
+                "cumulative_quote": -2771727.586959788
               },
               {
-                "end_utc": "2026-12-23T10:25:00Z",
-                "net_quote": -278958.4542153,
-                "cumulative_quote": 2812037.8449432
+                "end_utc": "2026-12-23T17:15:00Z",
+                "net_quote": 179233.0627981981,
+                "cumulative_quote": -2592494.5241615903
               },
               {
-                "end_utc": "2026-12-23T10:30:00Z",
-                "net_quote": 128980.7399821,
-                "cumulative_quote": 2941018.5849253
+                "end_utc": "2026-12-23T17:20:00Z",
+                "net_quote": 1288843.1433701208,
+                "cumulative_quote": -1303651.3807914695
               },
               {
-                "end_utc": "2026-12-23T10:35:00Z",
-                "net_quote": 200838.2548284,
-                "cumulative_quote": 3141856.8397537
+                "end_utc": "2026-12-23T17:25:00Z",
+                "net_quote": 759493.6710639372,
+                "cumulative_quote": -544157.7097275321
               },
               {
-                "end_utc": "2026-12-23T10:40:00Z",
-                "net_quote": 62298.4083318,
-                "cumulative_quote": 3204155.2480855
+                "end_utc": "2026-12-23T17:30:00Z",
+                "net_quote": -246617.987700184,
+                "cumulative_quote": -790775.6974277161
               },
               {
-                "end_utc": "2026-12-23T10:45:00Z",
-                "net_quote": -366495.1968525,
-                "cumulative_quote": 2837660.051233
+                "end_utc": "2026-12-23T17:35:00Z",
+                "net_quote": -598432.4507183543,
+                "cumulative_quote": -1389208.1481460703
               },
               {
-                "end_utc": "2026-12-23T10:50:00Z",
-                "net_quote": 121407.6366187,
-                "cumulative_quote": 2959067.6878517
+                "end_utc": "2026-12-23T17:40:00Z",
+                "net_quote": -272466.284606041,
+                "cumulative_quote": -1661674.4327521115
               },
               {
-                "end_utc": "2026-12-23T10:55:00Z",
-                "net_quote": -698179.5994096,
-                "cumulative_quote": 2260888.0884421
+                "end_utc": "2026-12-23T17:45:00Z",
+                "net_quote": -130382.0546123637,
+                "cumulative_quote": -1792056.4873644751
               }
             ],
-            "record_count": 32387,
-            "underlying_match_count": 122150,
-            "large_record_count": 324,
-            "large_individual_match_count": null,
+            "record_count": 52911,
+            "underlying_match_count": 52911,
+            "large_record_count": 530,
+            "large_individual_match_count": 530,
             "unique_taker_order_count": null,
-            "large_amount_basis": "aggregate_group_notional",
-            "large_cvd_anchor_utc": "2026-12-23T09:55:00Z",
+            "large_amount_basis": "individual_match_notional",
+            "large_cvd_anchor_utc": "2026-12-23T16:45:00Z",
             "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-            "large_threshold_quote": 15275.4306384,
-            "first_trade_id": 4179453548,
-            "last_trade_id": 4179485934,
-            "price_change_pct": 0.18492174275542939,
-            "volume_btc": 511.30788
+            "large_threshold_quote": 10634.114618288,
+            "first_trade_id": 1199229012,
+            "last_trade_id": 1199281922,
+            "price_change_pct": 0.5261804620582345,
+            "volume_btc": 559.35229411
           }
         }
       },
@@ -632,672 +1373,13 @@
         "id_gaps": 0,
         "fill_id_gaps": false,
         "reversed_time": false,
-        "pages": 33,
-        "oldest_ms": 1798019641633,
-        "newest_ms": 1798023300751,
-        "requested_start_utc": "2026-12-23T09:55:00Z",
-        "requested_end_utc": "2026-12-23T10:55:00Z"
+        "pages": 58,
+        "oldest_ms": 1798044208568,
+        "newest_ms": 1798048180638,
+        "requested_start_utc": "2026-12-23T16:45:00Z",
+        "requested_end_utc": "2026-12-23T17:45:00Z"
       },
-      "latest_trade_age_seconds": 200.805,
-      "monitoring_eligible": true
-    },
-    "coinbase": {
-      "exchange": "coinbase",
-      "symbol": "BTC-USD",
-      "quote_currency": "USD",
-      "amount_conversion": "none; thresholds are native quote units, USDT is not assumed USD",
-      "latest_price": "47151.63000000",
-      "latest_trade_utc": "2026-12-23T10:58:05.074000Z",
-      "trade_kind": "individual_match",
-      "statistical_contract": {
-        "large_record_basis": "individual_match",
-        "large_records_comparable_across_exchanges": false,
-        "unique_taker_order_count": null,
-        "institutional_identity_known": false
-      },
-      "windows": {
-        "5m": {
-          "start_utc": "2026-12-23T10:50:00Z",
-          "end_utc": "2026-12-23T10:55:00Z",
-          "coverage": "complete",
-          "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-          "buy_quote": 288986.3505482189,
-          "sell_quote": 525806.3482190238,
-          "large_buy_quote": 0.0,
-          "large_sell_quote": 0.0,
-          "large_net_quote": 0.0,
-          "cvd_quote": -236819.9976708049,
-          "large_share": 0.0,
-          "trade_count": 1493,
-          "large_count": 0,
-          "large_buy_count": 0,
-          "large_sell_count": 0,
-          "tiers": [
-            {
-              "min_inclusive_quote": 100000.0,
-              "max_exclusive_quote": 500000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 500000.0,
-              "max_exclusive_quote": 1000000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 1000000.0,
-              "max_exclusive_quote": 5000000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 5000000.0,
-              "max_exclusive_quote": null,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            }
-          ],
-          "consecutive_events": [],
-          "large_cvd_series": [
-            {
-              "end_utc": "2026-12-23T10:55:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            }
-          ],
-          "record_count": 1493,
-          "underlying_match_count": 1493,
-          "large_record_count": 0,
-          "large_individual_match_count": 0,
-          "unique_taker_order_count": null,
-          "large_amount_basis": "individual_match_notional",
-          "large_cvd_anchor_utc": "2026-12-23T10:50:00Z",
-          "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-          "large_threshold_quote": 100000.0,
-          "first_trade_id": 1198799445,
-          "last_trade_id": 1198800937,
-          "price_change_pct": -0.05993232095007341,
-          "volume_btc": 17.26035192
-        },
-        "15m": {
-          "start_utc": "2026-12-23T10:40:00Z",
-          "end_utc": "2026-12-23T10:55:00Z",
-          "coverage": "complete",
-          "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-          "buy_quote": 1004943.4054386338,
-          "sell_quote": 1318399.3734810695,
-          "large_buy_quote": 0.0,
-          "large_sell_quote": 0.0,
-          "large_net_quote": 0.0,
-          "cvd_quote": -313455.9680424358,
-          "large_share": 0.0,
-          "trade_count": 5128,
-          "large_count": 0,
-          "large_buy_count": 0,
-          "large_sell_count": 0,
-          "tiers": [
-            {
-              "min_inclusive_quote": 100000.0,
-              "max_exclusive_quote": 500000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 500000.0,
-              "max_exclusive_quote": 1000000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 1000000.0,
-              "max_exclusive_quote": 5000000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 5000000.0,
-              "max_exclusive_quote": null,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            }
-          ],
-          "consecutive_events": [],
-          "large_cvd_series": [
-            {
-              "end_utc": "2026-12-23T10:45:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:50:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:55:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            }
-          ],
-          "record_count": 5128,
-          "underlying_match_count": 5128,
-          "large_record_count": 0,
-          "large_individual_match_count": 0,
-          "unique_taker_order_count": null,
-          "large_amount_basis": "individual_match_notional",
-          "large_cvd_anchor_utc": "2026-12-23T10:40:00Z",
-          "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-          "large_threshold_quote": 100000.0,
-          "first_trade_id": 1198795810,
-          "last_trade_id": 1198800937,
-          "price_change_pct": -0.04102857384931478,
-          "volume_btc": 49.21030447
-        },
-        "60m": {
-          "start_utc": "2026-12-23T09:55:00Z",
-          "end_utc": "2026-12-23T10:55:00Z",
-          "coverage": "complete",
-          "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-          "buy_quote": 6039490.341132834,
-          "sell_quote": 6402303.238659395,
-          "large_buy_quote": 0.0,
-          "large_sell_quote": 0.0,
-          "large_net_quote": 0.0,
-          "cvd_quote": -362812.8975265617,
-          "large_share": 0.0,
-          "trade_count": 26206,
-          "large_count": 0,
-          "large_buy_count": 0,
-          "large_sell_count": 0,
-          "tiers": [
-            {
-              "min_inclusive_quote": 100000.0,
-              "max_exclusive_quote": 500000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 500000.0,
-              "max_exclusive_quote": 1000000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 1000000.0,
-              "max_exclusive_quote": 5000000.0,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            },
-            {
-              "min_inclusive_quote": 5000000.0,
-              "max_exclusive_quote": null,
-              "buy_quote": 0.0,
-              "sell_quote": 0.0,
-              "buy_count": 0,
-              "sell_count": 0
-            }
-          ],
-          "consecutive_events": [],
-          "large_cvd_series": [
-            {
-              "end_utc": "2026-12-23T10:00:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:05:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:10:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:15:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:20:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:25:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:30:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:35:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:40:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:45:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:50:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            },
-            {
-              "end_utc": "2026-12-23T10:55:00Z",
-              "net_quote": 0.0,
-              "cumulative_quote": 0.0
-            }
-          ],
-          "record_count": 26206,
-          "underlying_match_count": 26206,
-          "large_record_count": 0,
-          "large_individual_match_count": 0,
-          "unique_taker_order_count": null,
-          "large_amount_basis": "individual_match_notional",
-          "large_cvd_anchor_utc": "2026-12-23T09:55:00Z",
-          "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-          "large_threshold_quote": 100000.0,
-          "first_trade_id": 1198774732,
-          "last_trade_id": 1198800937,
-          "price_change_pct": 0.19728778134263125,
-          "volume_btc": 263.65603097
-        }
-      },
-      "dynamic": {
-        "quantile": 0.99,
-        "threshold_quote": 10114.8754333466,
-        "sample_count": 26206,
-        "calibration_start_utc": "2026-12-23T09:55:00Z",
-        "calibration_end_utc": "2026-12-23T10:55:00Z",
-        "method": "nearest-rank empirical quantile of same-window feed records; descriptive in-sample, not predictive",
-        "windows": {
-          "5m": {
-            "start_utc": "2026-12-23T10:50:00Z",
-            "end_utc": "2026-12-23T10:55:00Z",
-            "coverage": "complete",
-            "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-            "buy_quote": 288986.3505482189,
-            "sell_quote": 525806.3482190238,
-            "large_buy_quote": 90199.3497279727,
-            "large_sell_quote": 235092.1452039777,
-            "large_net_quote": -144892.795476005,
-            "cvd_quote": -236819.9976708049,
-            "large_share": 0.3992322162730555,
-            "trade_count": 1493,
-            "large_count": 20,
-            "large_buy_count": 5,
-            "large_sell_count": 15,
-            "tiers": [
-              {
-                "min_inclusive_quote": 100000.0,
-                "max_exclusive_quote": 500000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 500000.0,
-                "max_exclusive_quote": 1000000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 1000000.0,
-                "max_exclusive_quote": 5000000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 5000000.0,
-                "max_exclusive_quote": null,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              }
-            ],
-            "consecutive_events": [],
-            "large_cvd_series": [
-              {
-                "end_utc": "2026-12-23T10:55:00Z",
-                "net_quote": -144892.795476005,
-                "cumulative_quote": -144892.795476005
-              }
-            ],
-            "record_count": 1493,
-            "underlying_match_count": 1493,
-            "large_record_count": 20,
-            "large_individual_match_count": 20,
-            "unique_taker_order_count": null,
-            "large_amount_basis": "individual_match_notional",
-            "large_cvd_anchor_utc": "2026-12-23T10:50:00Z",
-            "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-            "large_threshold_quote": 10114.8754333466,
-            "first_trade_id": 1198799445,
-            "last_trade_id": 1198800937,
-            "price_change_pct": -0.05993232095007341,
-            "volume_btc": 17.26035192
-          },
-          "15m": {
-            "start_utc": "2026-12-23T10:40:00Z",
-            "end_utc": "2026-12-23T10:55:00Z",
-            "coverage": "complete",
-            "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-            "buy_quote": 1004943.4054386338,
-            "sell_quote": 1318399.3734810695,
-            "large_buy_quote": 344590.8950465771,
-            "large_sell_quote": 668491.7465579372,
-            "large_net_quote": -323900.8515113601,
-            "cvd_quote": -313455.9680424358,
-            "large_share": 0.4360452752802893,
-            "trade_count": 5128,
-            "large_count": 65,
-            "large_buy_count": 24,
-            "large_sell_count": 41,
-            "tiers": [
-              {
-                "min_inclusive_quote": 100000.0,
-                "max_exclusive_quote": 500000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 500000.0,
-                "max_exclusive_quote": 1000000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 1000000.0,
-                "max_exclusive_quote": 5000000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 5000000.0,
-                "max_exclusive_quote": null,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              }
-            ],
-            "consecutive_events": [
-              {
-                "taker_side": "sell",
-                "start_utc": "2026-12-23T10:48:48.192000Z",
-                "end_utc": "2026-12-23T10:48:48.192000Z",
-                "record_count": 3,
-                "notional_quote": 39284.0570917781,
-                "first_id": 1198799078,
-                "last_id": 1198799080
-              }
-            ],
-            "large_cvd_series": [
-              {
-                "end_utc": "2026-12-23T10:45:00Z",
-                "net_quote": -154179.0357059181,
-                "cumulative_quote": -154179.0357059181
-              },
-              {
-                "end_utc": "2026-12-23T10:50:00Z",
-                "net_quote": -24829.020329437,
-                "cumulative_quote": -179008.0560353551
-              },
-              {
-                "end_utc": "2026-12-23T10:55:00Z",
-                "net_quote": -144892.795476005,
-                "cumulative_quote": -323900.8515113601
-              }
-            ],
-            "record_count": 5128,
-            "underlying_match_count": 5128,
-            "large_record_count": 65,
-            "large_individual_match_count": 65,
-            "unique_taker_order_count": null,
-            "large_amount_basis": "individual_match_notional",
-            "large_cvd_anchor_utc": "2026-12-23T10:40:00Z",
-            "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-            "large_threshold_quote": 10114.8754333466,
-            "first_trade_id": 1198795810,
-            "last_trade_id": 1198800937,
-            "price_change_pct": -0.04102857384931478,
-            "volume_btc": 49.21030447
-          },
-          "60m": {
-            "start_utc": "2026-12-23T09:55:00Z",
-            "end_utc": "2026-12-23T10:55:00Z",
-            "coverage": "complete",
-            "count_unit": "feed_records; Binance aggregate groups, Coinbase individual matches; NOT unique orders",
-            "buy_quote": 6039490.341132834,
-            "sell_quote": 6402303.238659395,
-            "large_buy_quote": 2001409.6836428535,
-            "large_sell_quote": 2593025.9945544647,
-            "large_net_quote": -591616.310911611,
-            "cvd_quote": -362812.8975265617,
-            "large_share": 0.36927438545994934,
-            "trade_count": 26206,
-            "large_count": 263,
-            "large_buy_count": 130,
-            "large_sell_count": 133,
-            "tiers": [
-              {
-                "min_inclusive_quote": 100000.0,
-                "max_exclusive_quote": 500000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 500000.0,
-                "max_exclusive_quote": 1000000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 1000000.0,
-                "max_exclusive_quote": 5000000.0,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              },
-              {
-                "min_inclusive_quote": 5000000.0,
-                "max_exclusive_quote": null,
-                "buy_quote": 0.0,
-                "sell_quote": 0.0,
-                "buy_count": 0,
-                "sell_count": 0
-              }
-            ],
-            "consecutive_events": [
-              {
-                "taker_side": "buy",
-                "start_utc": "2026-12-23T10:01:00.201000Z",
-                "end_utc": "2026-12-23T10:01:00.207000Z",
-                "record_count": 3,
-                "notional_quote": 70644.3183836598,
-                "first_id": 1198777887,
-                "last_id": 1198777889
-              },
-              {
-                "taker_side": "sell",
-                "start_utc": "2026-12-23T10:02:09.736000Z",
-                "end_utc": "2026-12-23T10:02:09.736000Z",
-                "record_count": 3,
-                "notional_quote": 65773.6099791748,
-                "first_id": 1198778719,
-                "last_id": 1198778721
-              },
-              {
-                "taker_side": "sell",
-                "start_utc": "2026-12-23T10:05:43.858000Z",
-                "end_utc": "2026-12-23T10:05:43.858000Z",
-                "record_count": 3,
-                "notional_quote": 39427.0465406497,
-                "first_id": 1198780887,
-                "last_id": 1198780889
-              },
-              {
-                "taker_side": "buy",
-                "start_utc": "2026-12-23T10:08:28.296000Z",
-                "end_utc": "2026-12-23T10:08:28.298000Z",
-                "record_count": 3,
-                "notional_quote": 49446.5121179846,
-                "first_id": 1198782406,
-                "last_id": 1198782408
-              },
-              {
-                "taker_side": "sell",
-                "start_utc": "2026-12-23T10:48:48.192000Z",
-                "end_utc": "2026-12-23T10:48:48.192000Z",
-                "record_count": 3,
-                "notional_quote": 39284.0570917781,
-                "first_id": 1198799078,
-                "last_id": 1198799080
-              }
-            ],
-            "large_cvd_series": [
-              {
-                "end_utc": "2026-12-23T10:00:00Z",
-                "net_quote": 58323.5225612294,
-                "cumulative_quote": 58323.5225612294
-              },
-              {
-                "end_utc": "2026-12-23T10:05:00Z",
-                "net_quote": -512266.8126359906,
-                "cumulative_quote": -453943.2900747612
-              },
-              {
-                "end_utc": "2026-12-23T10:10:00Z",
-                "net_quote": 238364.3488253702,
-                "cumulative_quote": -215578.941249391
-              },
-              {
-                "end_utc": "2026-12-23T10:15:00Z",
-                "net_quote": 102963.9570596329,
-                "cumulative_quote": -112614.9841897581
-              },
-              {
-                "end_utc": "2026-12-23T10:20:00Z",
-                "net_quote": -79813.608517703,
-                "cumulative_quote": -192428.5927074611
-              },
-              {
-                "end_utc": "2026-12-23T10:25:00Z",
-                "net_quote": -72962.4537387968,
-                "cumulative_quote": -265391.0464462579
-              },
-              {
-                "end_utc": "2026-12-23T10:30:00Z",
-                "net_quote": -28210.1448209709,
-                "cumulative_quote": -293601.1912672288
-              },
-              {
-                "end_utc": "2026-12-23T10:35:00Z",
-                "net_quote": -50719.0804675243,
-                "cumulative_quote": -344320.2717347531
-              },
-              {
-                "end_utc": "2026-12-23T10:40:00Z",
-                "net_quote": 76604.8123345022,
-                "cumulative_quote": -267715.4594002509
-              },
-              {
-                "end_utc": "2026-12-23T10:45:00Z",
-                "net_quote": -154179.0357059181,
-                "cumulative_quote": -421894.495106169
-              },
-              {
-                "end_utc": "2026-12-23T10:50:00Z",
-                "net_quote": -24829.020329437,
-                "cumulative_quote": -446723.515435606
-              },
-              {
-                "end_utc": "2026-12-23T10:55:00Z",
-                "net_quote": -144892.795476005,
-                "cumulative_quote": -591616.310911611
-              }
-            ],
-            "record_count": 26206,
-            "underlying_match_count": 26206,
-            "large_record_count": 263,
-            "large_individual_match_count": 263,
-            "unique_taker_order_count": null,
-            "large_amount_basis": "individual_match_notional",
-            "large_cvd_anchor_utc": "2026-12-23T09:55:00Z",
-            "large_cvd_definition": "sum of large taker-buy minus large taker-sell since explicit window anchor; no cross-gap continuation",
-            "large_threshold_quote": 10114.8754333466,
-            "first_trade_id": 1198774732,
-            "last_trade_id": 1198800937,
-            "price_change_pct": 0.19728778134263125,
-            "volume_btc": 263.65603097
-          }
-        }
-      },
-      "coverage_proof": {
-        "coverage": "complete",
-        "reason": "temporal_brackets_reached",
-        "id_gaps": 0,
-        "fill_id_gaps": false,
-        "reversed_time": false,
-        "pages": 28,
-        "oldest_ms": 1798019578438,
-        "newest_ms": 1798023485074,
-        "requested_start_utc": "2026-12-23T09:55:00Z",
-        "requested_end_utc": "2026-12-23T10:55:00Z"
-      },
-      "latest_trade_age_seconds": 16.482,
+      "latest_trade_age_seconds": 54.559,
       "monitoring_eligible": true
     }
   },
@@ -1307,114 +1389,114 @@
       "source": "https://data-api.binance.vision/api/v3/depth",
       "exchange": "binance",
       "quote_currency": "USDT",
-      "observed_utc": "2026-12-23T10:58:07.004000Z",
+      "observed_utc": "2026-12-23T17:49:45.221000Z",
       "exchange_event_utc": null,
-      "sequence": 105919843567,
+      "sequence": 105940745139,
       "bids": [
         {
-          "price": "47212.34000000",
-          "quantity_btc": "2.24577000",
-          "notional_quote": "106028.0568018000000000"
+          "price": "47067.28000000",
+          "quantity_btc": "2.13337000",
+          "notional_quote": "100411.9231336000000000"
         },
         {
-          "price": "47212.33000000",
-          "quantity_btc": "0.00011000",
-          "notional_quote": "5.1933563000000000"
+          "price": "47067.27000000",
+          "quantity_btc": "0.00154000",
+          "notional_quote": "72.4835958000000000"
         },
         {
-          "price": "47212.04000000",
-          "quantity_btc": "0.00022000",
-          "notional_quote": "10.3866488000000000"
+          "price": "47067.21000000",
+          "quantity_btc": "0.00024000",
+          "notional_quote": "11.2961304000000000"
         },
         {
-          "price": "47211.21000000",
-          "quantity_btc": "0.00012000",
-          "notional_quote": "5.6653452000000000"
+          "price": "47067.20000000",
+          "quantity_btc": "0.26488000",
+          "notional_quote": "12467.1599360000000000"
         },
         {
-          "price": "47211.20000000",
-          "quantity_btc": "0.01430000",
-          "notional_quote": "675.1201600000000000"
+          "price": "47067.19000000",
+          "quantity_btc": "0.70199000",
+          "notional_quote": "33040.6967081000000000"
         },
         {
-          "price": "47211.17000000",
-          "quantity_btc": "0.00011000",
-          "notional_quote": "5.1932287000000000"
+          "price": "47067.01000000",
+          "quantity_btc": "0.00024000",
+          "notional_quote": "11.2960824000000000"
         },
         {
-          "price": "47211.15000000",
-          "quantity_btc": "0.00011000",
-          "notional_quote": "5.1932265000000000"
+          "price": "47067.00000000",
+          "quantity_btc": "0.05380000",
+          "notional_quote": "2532.2046000000000000"
         },
         {
-          "price": "47211.08000000",
+          "price": "47066.84000000",
           "quantity_btc": "0.00030000",
-          "notional_quote": "14.1633240000000000"
+          "notional_quote": "14.1200520000000000"
         },
         {
-          "price": "47211.01000000",
-          "quantity_btc": "0.00012000",
-          "notional_quote": "5.6653212000000000"
+          "price": "47066.51000000",
+          "quantity_btc": "0.00024000",
+          "notional_quote": "11.2959624000000000"
         },
         {
-          "price": "47211.00000000",
-          "quantity_btc": "0.08070000",
-          "notional_quote": "3809.9277000000000000"
+          "price": "47066.50000000",
+          "quantity_btc": "0.05391000",
+          "notional_quote": "2537.3550150000000000"
         }
       ],
       "asks": [
         {
-          "price": "47212.35000000",
-          "quantity_btc": "5.11801000",
-          "notional_quote": "241633.2794235000000000"
+          "price": "47067.29000000",
+          "quantity_btc": "2.98188000",
+          "notional_quote": "140349.0107052000000000"
         },
         {
-          "price": "47212.36000000",
-          "quantity_btc": "0.00033000",
-          "notional_quote": "15.5800788000000000"
+          "price": "47067.30000000",
+          "quantity_btc": "0.00655000",
+          "notional_quote": "308.2908150000000000"
         },
         {
-          "price": "47212.97000000",
-          "quantity_btc": "0.00030000",
-          "notional_quote": "14.1638910000000000"
-        },
-        {
-          "price": "47213.04000000",
-          "quantity_btc": "0.00011000",
-          "notional_quote": "5.1934344000000000"
-        },
-        {
-          "price": "47213.08000000",
-          "quantity_btc": "0.00011000",
-          "notional_quote": "5.1934388000000000"
-        },
-        {
-          "price": "47213.46000000",
+          "price": "47067.49000000",
           "quantity_btc": "0.00024000",
-          "notional_quote": "11.3312304000000000"
+          "notional_quote": "11.2961976000000000"
         },
         {
-          "price": "47213.49000000",
-          "quantity_btc": "0.00012000",
-          "notional_quote": "5.6656188000000000"
+          "price": "47067.50000000",
+          "quantity_btc": "0.05402000",
+          "notional_quote": "2542.5863500000000000"
         },
         {
-          "price": "47213.50000000",
-          "quantity_btc": "0.01060000",
-          "notional_quote": "500.4631000000000000"
+          "price": "47067.59000000",
+          "quantity_btc": "0.00022000",
+          "notional_quote": "10.3548698000000000"
         },
         {
-          "price": "47213.51000000",
+          "price": "47067.81000000",
+          "quantity_btc": "0.00035000",
+          "notional_quote": "16.4737335000000000"
+        },
+        {
+          "price": "47067.82000000",
+          "quantity_btc": "0.10697000",
+          "notional_quote": "5034.8447054000000000"
+        },
+        {
+          "price": "47068.23000000",
           "quantity_btc": "0.00011000",
-          "notional_quote": "5.1934861000000000"
+          "notional_quote": "5.1775053000000000"
         },
         {
-          "price": "47213.54000000",
+          "price": "47068.42000000",
+          "quantity_btc": "0.01482000",
+          "notional_quote": "697.5539844000000000"
+        },
+        {
+          "price": "47068.47000000",
           "quantity_btc": "0.00011000",
-          "notional_quote": "5.1934894000000000"
+          "notional_quote": "5.1775317000000000"
         }
       ],
-      "imbalance_btc": -0.37315542231560916,
+      "imbalance_btc": 0.007095602420409738,
       "walls": {
         "bids": [],
         "asks": []
@@ -1434,114 +1516,114 @@
       "source": "https://api.exchange.coinbase.com/products/BTC-USD/book",
       "exchange": "coinbase",
       "quote_currency": "USD",
-      "observed_utc": "2026-12-23T10:58:18.919000Z",
+      "observed_utc": "2026-12-23T17:50:31.142000Z",
       "exchange_event_utc": null,
-      "sequence": 142515265254,
+      "sequence": 142537923493,
       "bids": [
         {
-          "price": "47145.33",
-          "quantity_btc": "0.00078311",
-          "notional_quote": "36.9199793763"
+          "price": "47003.61",
+          "quantity_btc": "0.15305981",
+          "notional_quote": "7194.3636159141"
         },
         {
-          "price": "47144.52",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1025991908"
+          "price": "47003.58",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.2011869674"
         },
         {
-          "price": "47144.29",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1025499041"
+          "price": "47002.36",
+          "quantity_btc": "0.00425504",
+          "notional_quote": "199.9969218944"
         },
         {
-          "price": "47143.47",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1023741863"
+          "price": "47002.35",
+          "quantity_btc": "0.00069701",
+          "notional_quote": "32.7611079735"
         },
         {
-          "price": "47142.76",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1022220404"
+          "price": "47001.87",
+          "quantity_btc": "0.20843482",
+          "notional_quote": "9796.8263131134"
         },
         {
-          "price": "47142.49",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1021641821"
+          "price": "47001.4",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.200713842"
         },
         {
-          "price": "47141.67",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1019884643"
+          "price": "47001.28",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.2006877984"
         },
         {
-          "price": "47141.42",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1019348918"
+          "price": "47001.26",
+          "quantity_btc": "0.38466343",
+          "notional_quote": "18079.6658859218"
         },
         {
-          "price": "47140.7",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.101780603"
+          "price": "47001.25",
+          "quantity_btc": "0.10039905",
+          "notional_quote": "4718.8808488125"
         },
         {
-          "price": "47140.18",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1016691722"
+          "price": "47001.18",
+          "quantity_btc": "0.00425504",
+          "notional_quote": "199.9919009472"
         }
       ],
       "asks": [
         {
-          "price": "47145.34",
-          "quantity_btc": "0.38248965",
-          "notional_quote": "18032.6045957310"
+          "price": "47003.62",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.2011956486"
         },
         {
-          "price": "47146.13",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1029441977"
+          "price": "47004.14",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.2013085042"
         },
         {
-          "price": "47146.43",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1030084847"
+          "price": "47004.71",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.2014322113"
         },
         {
-          "price": "47146.52",
-          "quantity_btc": "0.0042422",
-          "notional_quote": "200.004967144"
+          "price": "47005.09",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.2015146827"
         },
         {
-          "price": "47147.2",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.103173488"
+          "price": "47006.12",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.2017382236"
         },
         {
-          "price": "47147.69",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1032784901"
+          "price": "47006.56",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.2018337168"
         },
         {
-          "price": "47148.11",
-          "quantity_btc": "0.00530275",
-          "notional_quote": "250.0146403025"
+          "price": "47007.24",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.2019812972"
         },
         {
-          "price": "47148.31",
-          "quantity_btc": "0.00021429",
-          "notional_quote": "10.1034113499"
+          "price": "47007.61",
+          "quantity_btc": "0.55267451",
+          "notional_quote": "25979.9078230211"
         },
         {
-          "price": "47148.38",
-          "quantity_btc": "0.01",
-          "notional_quote": "471.4838"
+          "price": "47007.74",
+          "quantity_btc": "0.00021703",
+          "notional_quote": "10.2020898122"
         },
         {
-          "price": "47148.39",
-          "quantity_btc": "0.20215193",
-          "notional_quote": "9531.1380348927"
+          "price": "47007.76",
+          "quantity_btc": "0.00425462",
+          "notional_quote": "200.0001558512"
         }
       ],
-      "imbalance_btc": -0.9910794238594456,
+      "imbalance_btc": 0.21041197750522575,
       "walls": {
         "bids": [],
         "asks": []
@@ -1582,7 +1664,7 @@
       "components": {
         "oi": {
           "status": "available",
-          "observed_utc": "2026-12-23T10:58:19.462000Z",
+          "observed_utc": "2026-12-23T17:50:31.845000Z",
           "exchange": "okx",
           "instrument": "BTC-USDT-SWAP",
           "market_type": "linear_perpetual_swap",
@@ -1590,41 +1672,41 @@
           "quote_currency": "USDT",
           "replaces_binance": false,
           "used_in_full_buy_evidence_score": false,
-          "as_of_utc": "2026-12-23T10:55:00Z",
+          "as_of_utc": "2026-12-23T17:45:00Z",
           "unit": "BTC",
-          "open_interest_btc": "32149.4580000001379",
-          "open_interest_contracts": "3214945.80000001379",
-          "reported_notional_usd": "1518505704.87660651338933",
+          "open_interest_btc": "32860.718400000172",
+          "open_interest_contracts": "3285795.28000001665",
+          "reported_notional_usd": "1543766975.7854480804052",
           "reported_notional_currency": "USD",
           "amount_conversion": "none; oiUsd is OKX-reported USD, not added to USDT",
           "changes": {
             "5m": {
-              "start_utc": "2026-12-23T10:50:00Z",
-              "end_utc": "2026-12-23T10:55:00Z",
+              "start_utc": "2026-12-23T17:40:00Z",
+              "end_utc": "2026-12-23T17:45:00Z",
               "coverage": "complete",
-              "delta_btc": 0.082799999997,
-              "pct": 0.00025754777342297975
+              "delta_btc": -5.7612999999923,
+              "pct": -0.0175294100633244
             },
             "15m": {
-              "start_utc": "2026-12-23T10:40:00Z",
-              "end_utc": "2026-12-23T10:55:00Z",
+              "start_utc": "2026-12-23T17:30:00Z",
+              "end_utc": "2026-12-23T17:45:00Z",
               "coverage": "complete",
-              "delta_btc": 4.2946999999998,
-              "pct": 0.013360330323783988
+              "delta_btc": -31.8625999999938,
+              "pct": -0.0968686525389833
             },
             "60m": {
-              "start_utc": "2026-12-23T09:55:00Z",
-              "end_utc": "2026-12-23T10:55:00Z",
+              "start_utc": "2026-12-23T16:45:00Z",
+              "end_utc": "2026-12-23T17:45:00Z",
               "coverage": "complete",
-              "delta_btc": 77.012900000008,
-              "pct": 0.24012169873511666
+              "delta_btc": -173.9087000000115,
+              "pct": -0.5264436600829998
             }
           },
           "fresh_at_read": true
         },
         "funding": {
           "status": "available",
-          "observed_utc": "2026-12-23T10:58:19.589000Z",
+          "observed_utc": "2026-12-23T17:50:32.043000Z",
           "exchange": "okx",
           "instrument": "BTC-USDT-SWAP",
           "market_type": "linear_perpetual_swap",
@@ -1632,15 +1714,15 @@
           "quote_currency": "USDT",
           "replaces_binance": false,
           "used_in_full_buy_evidence_score": false,
-          "rate": "0.0000863922641193",
-          "actual_funding_utc": "2026-12-23T08:00:00Z",
+          "rate": "0.0001",
+          "actual_funding_utc": "2026-12-23T16:00:00Z",
           "rate_kind": "last_settled",
           "source_rate_field": "realizedRate",
           "fresh_at_read": true
         },
         "flow": {
           "status": "available",
-          "observed_utc": "2026-12-23T10:58:19.741000Z",
+          "observed_utc": "2026-12-23T17:50:32.238000Z",
           "exchange": "okx",
           "instrument": "BTC-USDT-SWAP",
           "market_type": "linear_perpetual_swap",
@@ -1654,31 +1736,31 @@
           "timestamp_basis": "bar opening timestamp; exclude current/unclosed bar",
           "windows": {
             "5m": {
-              "start_utc": "2026-12-23T10:50:00Z",
-              "end_utc": "2026-12-23T10:55:00Z",
+              "start_utc": "2026-12-23T17:40:00Z",
+              "end_utc": "2026-12-23T17:45:00Z",
               "coverage": "complete",
               "missing_intervals": [],
-              "buy_btc": 25.4439,
-              "sell_btc": 20.0154,
-              "cvd_btc": 5.4285
+              "buy_btc": 232.3108,
+              "sell_btc": 219.5234,
+              "cvd_btc": 12.787399999999991
             },
             "15m": {
-              "start_utc": "2026-12-23T10:40:00Z",
-              "end_utc": "2026-12-23T10:55:00Z",
+              "start_utc": "2026-12-23T17:30:00Z",
+              "end_utc": "2026-12-23T17:45:00Z",
               "coverage": "complete",
               "missing_intervals": [],
-              "buy_btc": 121.5071,
-              "sell_btc": 121.42750000000001,
-              "cvd_btc": 0.0795999999999957
+              "buy_btc": 779.6379,
+              "sell_btc": 902.9319,
+              "cvd_btc": -123.29400000000001
             },
             "60m": {
-              "start_utc": "2026-12-23T09:55:00Z",
-              "end_utc": "2026-12-23T10:55:00Z",
+              "start_utc": "2026-12-23T16:45:00Z",
+              "end_utc": "2026-12-23T17:45:00Z",
               "coverage": "complete",
               "missing_intervals": [],
-              "buy_btc": 1309.4688999999998,
-              "sell_btc": 1237.4236,
-              "cvd_btc": 72.04529999999995
+              "buy_btc": 2671.5335999999998,
+              "sell_btc": 2637.7176,
+              "cvd_btc": 33.81600000000001
             }
           },
           "cvd_definition": "window taker buy BTC minus taker sell BTC; no conversion to quote notional",
@@ -1695,399 +1777,663 @@
   "source_audit": {
     "binance_trades": [
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&startTime=1798019640000",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&startTime=1798044240000",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:37.583000Z",
+        "requested_utc": "2026-12-23T17:48:47.060000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:38.595000Z",
+        "received_utc": "2026-12-23T17:48:47.989000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:38 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:47 GMT",
           "x-mbx-used-weight": "4",
           "x-mbx-used-weight-1m": "4"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179453969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179875909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:38.920000Z",
+        "requested_utc": "2026-12-23T17:48:48.366000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:39.327000Z",
+        "received_utc": "2026-12-23T17:48:48.933000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:39 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:48 GMT",
           "x-mbx-used-weight": "8",
           "x-mbx-used-weight-1m": "8"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179454969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179876909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:39.750000Z",
+        "requested_utc": "2026-12-23T17:48:49.435000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:40.256000Z",
+        "received_utc": "2026-12-23T17:48:50.097000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:40 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:49 GMT",
           "x-mbx-used-weight": "12",
           "x-mbx-used-weight-1m": "12"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179455969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179877909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:40.580000Z",
+        "requested_utc": "2026-12-23T17:48:50.473000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:41.109000Z",
+        "received_utc": "2026-12-23T17:48:51.116000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:40 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:50 GMT",
           "x-mbx-used-weight": "16",
           "x-mbx-used-weight-1m": "16"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179456969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179878909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:41.433000Z",
+        "requested_utc": "2026-12-23T17:48:51.494000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:41.936000Z",
+        "received_utc": "2026-12-23T17:48:52.029000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:41 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:51 GMT",
           "x-mbx-used-weight": "20",
           "x-mbx-used-weight-1m": "20"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179457969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179879909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:42.261000Z",
+        "requested_utc": "2026-12-23T17:48:52.535000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:42.760000Z",
+        "received_utc": "2026-12-23T17:48:53.099000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:42 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:53 GMT",
           "x-mbx-used-weight": "24",
           "x-mbx-used-weight-1m": "24"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179458969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179880909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:43.083000Z",
+        "requested_utc": "2026-12-23T17:48:53.603000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:43.590000Z",
+        "received_utc": "2026-12-23T17:48:54.258000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:43 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:54 GMT",
           "x-mbx-used-weight": "28",
           "x-mbx-used-weight-1m": "28"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179459969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179881909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:43.915000Z",
+        "requested_utc": "2026-12-23T17:48:54.636000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:44.426000Z",
+        "received_utc": "2026-12-23T17:48:55.157000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:44 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:55 GMT",
           "x-mbx-used-weight": "32",
           "x-mbx-used-weight-1m": "32"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179460969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179882909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:44.751000Z",
+        "requested_utc": "2026-12-23T17:48:55.660000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:45.276000Z",
+        "received_utc": "2026-12-23T17:48:56.200000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:45 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:56 GMT",
           "x-mbx-used-weight": "36",
           "x-mbx-used-weight-1m": "36"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179461969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179883909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:45.600000Z",
+        "requested_utc": "2026-12-23T17:48:56.707000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:46.103000Z",
+        "received_utc": "2026-12-23T17:48:57.358000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:45 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:57 GMT",
           "x-mbx-used-weight": "40",
           "x-mbx-used-weight-1m": "40"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179462969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179884909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:46.428000Z",
+        "requested_utc": "2026-12-23T17:48:57.737000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:46.929000Z",
+        "received_utc": "2026-12-23T17:48:58.397000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:46 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:58 GMT",
           "x-mbx-used-weight": "44",
           "x-mbx-used-weight-1m": "44"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179463969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179885909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:47.255000Z",
+        "requested_utc": "2026-12-23T17:48:58.778000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:47.760000Z",
+        "received_utc": "2026-12-23T17:48:59.427000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:47 GMT",
+          "date": "Wed, 23 Dec 2026 17:48:59 GMT",
           "x-mbx-used-weight": "48",
           "x-mbx-used-weight-1m": "48"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179464969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179886909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:48.086000Z",
+        "requested_utc": "2026-12-23T17:48:59.806000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:57:48.588000Z",
+        "received_utc": "2026-12-23T17:49:00.452000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:48 GMT",
-          "x-mbx-used-weight": "52",
-          "x-mbx-used-weight-1m": "52"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179465969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:48.913000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:49.419000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:49 GMT",
-          "x-mbx-used-weight": "56",
-          "x-mbx-used-weight-1m": "56"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179466969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:49.744000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:50.145000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:50 GMT",
-          "x-mbx-used-weight": "60",
-          "x-mbx-used-weight-1m": "60"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179467969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:50.565000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:50.971000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:50 GMT",
-          "x-mbx-used-weight": "64",
-          "x-mbx-used-weight-1m": "64"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179468969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:51.395000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:51.901000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:51 GMT",
-          "x-mbx-used-weight": "68",
-          "x-mbx-used-weight-1m": "68"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179469969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:52.227000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:52.633000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:52 GMT",
-          "x-mbx-used-weight": "72",
-          "x-mbx-used-weight-1m": "72"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179470969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:53.057000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:53.594000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:53 GMT",
-          "x-mbx-used-weight": "76",
-          "x-mbx-used-weight-1m": "76"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179471969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:53.919000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:54.452000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:54 GMT",
-          "x-mbx-used-weight": "80",
-          "x-mbx-used-weight-1m": "80"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179472969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:54.777000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:55.282000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:55 GMT",
-          "x-mbx-used-weight": "84",
-          "x-mbx-used-weight-1m": "84"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179473969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:55.608000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:56.521000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:56 GMT",
-          "x-mbx-used-weight": "88",
-          "x-mbx-used-weight-1m": "88"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179474969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:56.847000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:57.288000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:57 GMT",
-          "x-mbx-used-weight": "92",
-          "x-mbx-used-weight-1m": "92"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179475969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:57.714000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:58.222000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:58 GMT",
-          "x-mbx-used-weight": "96",
-          "x-mbx-used-weight-1m": "96"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179476969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:58.549000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:59.087000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:58 GMT",
-          "x-mbx-used-weight": "100",
-          "x-mbx-used-weight-1m": "100"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179477969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:57:59.414000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:57:59.913000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:57:59 GMT",
-          "x-mbx-used-weight": "104",
-          "x-mbx-used-weight-1m": "104"
-        }
-      },
-      {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179478969",
-        "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:00.238000Z",
-        "status": 200,
-        "received_utc": "2026-12-23T10:58:00.742000Z",
-        "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:00 GMT",
+          "date": "Wed, 23 Dec 2026 17:49:00 GMT",
           "x-mbx-used-weight": "4",
           "x-mbx-used-weight-1m": "4"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179479969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179887909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:01.068000Z",
+        "requested_utc": "2026-12-23T17:49:00.829000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:01.575000Z",
+        "received_utc": "2026-12-23T17:49:01.348000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:01 GMT",
+          "date": "Wed, 23 Dec 2026 17:49:01 GMT",
           "x-mbx-used-weight": "8",
           "x-mbx-used-weight-1m": "8"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179480969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179888909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:01.903000Z",
+        "requested_utc": "2026-12-23T17:49:01.852000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:02.408000Z",
+        "received_utc": "2026-12-23T17:49:02.504000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:02 GMT",
+          "date": "Wed, 23 Dec 2026 17:49:02 GMT",
           "x-mbx-used-weight": "12",
           "x-mbx-used-weight-1m": "12"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179481969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179889909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:02.736000Z",
+        "requested_utc": "2026-12-23T17:49:02.883000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:03.675000Z",
+        "received_utc": "2026-12-23T17:49:03.532000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:03 GMT",
+          "date": "Wed, 23 Dec 2026 17:49:03 GMT",
           "x-mbx-used-weight": "16",
           "x-mbx-used-weight-1m": "16"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179482969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179890909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:04.003000Z",
+        "requested_utc": "2026-12-23T17:49:03.911000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:04.405000Z",
+        "received_utc": "2026-12-23T17:49:04.428000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:04 GMT",
+          "date": "Wed, 23 Dec 2026 17:49:04 GMT",
           "x-mbx-used-weight": "20",
           "x-mbx-used-weight-1m": "20"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179483969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179891909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:04.828000Z",
+        "requested_utc": "2026-12-23T17:49:04.931000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:05.237000Z",
+        "received_utc": "2026-12-23T17:49:05.578000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:05 GMT",
+          "date": "Wed, 23 Dec 2026 17:49:05 GMT",
           "x-mbx-used-weight": "24",
           "x-mbx-used-weight-1m": "24"
         }
       },
       {
-        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179484969",
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179892909",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:05.664000Z",
+        "requested_utc": "2026-12-23T17:49:05.959000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:06.069000Z",
+        "received_utc": "2026-12-23T17:49:06.633000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:06 GMT",
+          "date": "Wed, 23 Dec 2026 17:49:06 GMT",
           "x-mbx-used-weight": "28",
           "x-mbx-used-weight-1m": "28"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179893909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:07.012000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:07.663000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:07 GMT",
+          "x-mbx-used-weight": "32",
+          "x-mbx-used-weight-1m": "32"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179894909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:08.042000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:08.707000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:08 GMT",
+          "x-mbx-used-weight": "36",
+          "x-mbx-used-weight-1m": "36"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179895909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:09.087000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:09.613000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:09 GMT",
+          "x-mbx-used-weight": "40",
+          "x-mbx-used-weight-1m": "40"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179896909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:10.120000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:10.648000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:10 GMT",
+          "x-mbx-used-weight": "44",
+          "x-mbx-used-weight-1m": "44"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179897909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:11.153000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:11.666000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:11 GMT",
+          "x-mbx-used-weight": "48",
+          "x-mbx-used-weight-1m": "48"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179898909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:12.297000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:12.944000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:12 GMT",
+          "x-mbx-used-weight": "52",
+          "x-mbx-used-weight-1m": "52"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179899909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:13.324000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:13.979000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:13 GMT",
+          "x-mbx-used-weight": "56",
+          "x-mbx-used-weight-1m": "56"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179900909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:14.484000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:15.004000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:14 GMT",
+          "x-mbx-used-weight": "60",
+          "x-mbx-used-weight-1m": "60"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179901909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:15.510000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:16.029000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:15 GMT",
+          "x-mbx-used-weight": "64",
+          "x-mbx-used-weight-1m": "64"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179902909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:16.534000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:17.178000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:16 GMT",
+          "x-mbx-used-weight": "68",
+          "x-mbx-used-weight-1m": "68"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179903909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:17.559000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:18.224000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:18 GMT",
+          "x-mbx-used-weight": "72",
+          "x-mbx-used-weight-1m": "72"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179904909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:18.604000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:19.123000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:19 GMT",
+          "x-mbx-used-weight": "76",
+          "x-mbx-used-weight-1m": "76"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179905909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:19.630000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:20.277000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:20 GMT",
+          "x-mbx-used-weight": "80",
+          "x-mbx-used-weight-1m": "80"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179906909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:20.658000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:21.302000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:21 GMT",
+          "x-mbx-used-weight": "84",
+          "x-mbx-used-weight-1m": "84"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179907909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:21.682000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:22.333000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:22 GMT",
+          "x-mbx-used-weight": "88",
+          "x-mbx-used-weight-1m": "88"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179908909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:22.715000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:23.363000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:23 GMT",
+          "x-mbx-used-weight": "92",
+          "x-mbx-used-weight-1m": "92"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179909909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:23.869000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:24.395000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:24 GMT",
+          "x-mbx-used-weight": "96",
+          "x-mbx-used-weight-1m": "96"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179910909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:24.901000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:25.548000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:25 GMT",
+          "x-mbx-used-weight": "100",
+          "x-mbx-used-weight-1m": "100"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179911909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:25.928000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:26.581000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:26 GMT",
+          "x-mbx-used-weight": "104",
+          "x-mbx-used-weight-1m": "104"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179912909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:26.963000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:27.620000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:27 GMT",
+          "x-mbx-used-weight": "108",
+          "x-mbx-used-weight-1m": "108"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179913909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:28.001000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:28.647000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:28 GMT",
+          "x-mbx-used-weight": "112",
+          "x-mbx-used-weight-1m": "112"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179914909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:29.029000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:29.556000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:29 GMT",
+          "x-mbx-used-weight": "116",
+          "x-mbx-used-weight-1m": "116"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179915909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:30.064000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:30.590000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:30 GMT",
+          "x-mbx-used-weight": "120",
+          "x-mbx-used-weight-1m": "120"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179916909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:31.099000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:31.744000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:31 GMT",
+          "x-mbx-used-weight": "124",
+          "x-mbx-used-weight-1m": "124"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179917909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:32.125000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:32.776000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:32 GMT",
+          "x-mbx-used-weight": "128",
+          "x-mbx-used-weight-1m": "128"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179918909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:33.160000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:33.825000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:33 GMT",
+          "x-mbx-used-weight": "132",
+          "x-mbx-used-weight-1m": "132"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179919909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:34.207000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:34.856000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:34 GMT",
+          "x-mbx-used-weight": "136",
+          "x-mbx-used-weight-1m": "136"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179920909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:35.239000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:35.889000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:35 GMT",
+          "x-mbx-used-weight": "140",
+          "x-mbx-used-weight-1m": "140"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179921909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:36.272000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:36.918000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:36 GMT",
+          "x-mbx-used-weight": "144",
+          "x-mbx-used-weight-1m": "144"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179922909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:37.299000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:37.953000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:37 GMT",
+          "x-mbx-used-weight": "148",
+          "x-mbx-used-weight-1m": "148"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179923909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:38.336000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:38.978000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:38 GMT",
+          "x-mbx-used-weight": "152",
+          "x-mbx-used-weight-1m": "152"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179924909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:39.360000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:40.010000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:39 GMT",
+          "x-mbx-used-weight": "156",
+          "x-mbx-used-weight-1m": "156"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179925909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:40.392000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:41.042000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:40 GMT",
+          "x-mbx-used-weight": "160",
+          "x-mbx-used-weight-1m": "160"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179926909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:41.426000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:42.079000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:41 GMT",
+          "x-mbx-used-weight": "164",
+          "x-mbx-used-weight-1m": "164"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179927909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:42.481000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:43.129000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:42 GMT",
+          "x-mbx-used-weight": "168",
+          "x-mbx-used-weight-1m": "168"
+        }
+      },
+      {
+        "url": "https://data-api.binance.vision/api/v3/aggTrades?symbol=BTCUSDT&limit=1000&fromId=4179928909",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:49:43.512000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:49:44.040000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:49:43 GMT",
+          "x-mbx-used-weight": "172",
+          "x-mbx-used-weight-1m": "172"
         }
       }
     ],
@@ -2095,13 +2441,13 @@
       {
         "url": "https://data-api.binance.vision/api/v3/depth?symbol=BTCUSDT&limit=10",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:06.572000Z",
+        "requested_utc": "2026-12-23T17:49:44.694000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:07.003000Z",
+        "received_utc": "2026-12-23T17:49:45.220000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:06 GMT",
-          "x-mbx-used-weight": "33",
-          "x-mbx-used-weight-1m": "33"
+          "date": "Wed, 23 Dec 2026 17:49:45 GMT",
+          "x-mbx-used-weight": "177",
+          "x-mbx-used-weight-1m": "177"
         }
       }
     ],
@@ -2109,309 +2455,639 @@
       {
         "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:07.004000Z",
+        "requested_utc": "2026-12-23T17:49:45.221000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:07.053000Z",
+        "received_utc": "2026-12-23T17:49:45.340000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:07 GMT",
-          "cb-after": "1198801062"
+          "date": "Wed, 23 Dec 2026 17:49:45 GMT",
+          "cb-after": "1199285435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198801062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199285435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:07.286000Z",
+        "requested_utc": "2026-12-23T17:49:45.592000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:07.318000Z",
+        "received_utc": "2026-12-23T17:49:45.638000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:07 GMT",
-          "cb-after": "1198800062"
+          "date": "Wed, 23 Dec 2026 17:49:45 GMT",
+          "cb-after": "1199284435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198800062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199284435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:07.552000Z",
+        "requested_utc": "2026-12-23T17:49:45.883000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:07.716000Z",
+        "received_utc": "2026-12-23T17:49:45.938000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:07 GMT",
-          "cb-after": "1198799062"
+          "date": "Wed, 23 Dec 2026 17:49:45 GMT",
+          "cb-after": "1199283435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198799062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199283435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:08.016000Z",
+        "requested_utc": "2026-12-23T17:49:46.192000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:08.271000Z",
+        "received_utc": "2026-12-23T17:49:46.256000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:08 GMT",
-          "cb-after": "1198798062"
+          "date": "Wed, 23 Dec 2026 17:49:46 GMT",
+          "cb-after": "1199282435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198798062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199282435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:08.505000Z",
+        "requested_utc": "2026-12-23T17:49:46.513000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:08.661000Z",
+        "received_utc": "2026-12-23T17:49:46.574000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:08 GMT",
-          "cb-after": "1198797062"
+          "date": "Wed, 23 Dec 2026 17:49:46 GMT",
+          "cb-after": "1199281435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198797062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199281435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:08.895000Z",
+        "requested_utc": "2026-12-23T17:49:46.829000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:09.049000Z",
+        "received_utc": "2026-12-23T17:49:46.878000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:09 GMT",
-          "cb-after": "1198796062"
+          "date": "Wed, 23 Dec 2026 17:49:46 GMT",
+          "cb-after": "1199280435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198796062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199280435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:09.282000Z",
+        "requested_utc": "2026-12-23T17:49:47.127000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:09.428000Z",
+        "received_utc": "2026-12-23T17:49:47.186000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:09 GMT",
-          "cb-after": "1198795062"
+          "date": "Wed, 23 Dec 2026 17:49:47 GMT",
+          "cb-after": "1199279435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198795062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199279435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:09.661000Z",
+        "requested_utc": "2026-12-23T17:49:47.434000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:09.800000Z",
+        "received_utc": "2026-12-23T17:49:47.496000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:09 GMT",
-          "cb-after": "1198794062"
+          "date": "Wed, 23 Dec 2026 17:49:47 GMT",
+          "cb-after": "1199278435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198794062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199278435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:10.035000Z",
+        "requested_utc": "2026-12-23T17:49:47.750000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:10.148000Z",
+        "received_utc": "2026-12-23T17:49:47.807000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:10 GMT",
-          "cb-after": "1198793062"
+          "date": "Wed, 23 Dec 2026 17:49:47 GMT",
+          "cb-after": "1199277435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198793062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199277435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:10.382000Z",
+        "requested_utc": "2026-12-23T17:49:48.061000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:10.528000Z",
+        "received_utc": "2026-12-23T17:49:48.667000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:10 GMT",
-          "cb-after": "1198792062"
+          "date": "Wed, 23 Dec 2026 17:49:48 GMT",
+          "cb-after": "1199276435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198792062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199276435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:10.761000Z",
+        "requested_utc": "2026-12-23T17:49:48.919000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:10.967000Z",
+        "received_utc": "2026-12-23T17:49:49.116000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:10 GMT",
-          "cb-after": "1198791062"
+          "date": "Wed, 23 Dec 2026 17:49:49 GMT",
+          "cb-after": "1199275435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198791062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199275435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:11.201000Z",
+        "requested_utc": "2026-12-23T17:49:49.364000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:11.323000Z",
+        "received_utc": "2026-12-23T17:49:54.674000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:11 GMT",
-          "cb-after": "1198790062"
+          "date": "Wed, 23 Dec 2026 17:49:54 GMT",
+          "cb-after": "1199274435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198790062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199274435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:11.557000Z",
+        "requested_utc": "2026-12-23T17:49:54.928000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:11.686000Z",
+        "received_utc": "2026-12-23T17:49:56.112000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:11 GMT",
-          "cb-after": "1198789062"
+          "date": "Wed, 23 Dec 2026 17:49:56 GMT",
+          "cb-after": "1199273435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198789062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199273435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:11.920000Z",
+        "requested_utc": "2026-12-23T17:49:56.367000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:12.187000Z",
+        "received_utc": "2026-12-23T17:49:56.785000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:12 GMT",
-          "cb-after": "1198788062"
+          "date": "Wed, 23 Dec 2026 17:49:56 GMT",
+          "cb-after": "1199272435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198788062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199272435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:12.422000Z",
+        "requested_utc": "2026-12-23T17:49:57.049000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:12.583000Z",
+        "received_utc": "2026-12-23T17:49:57.299000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:12 GMT",
-          "cb-after": "1198787062"
+          "date": "Wed, 23 Dec 2026 17:49:57 GMT",
+          "cb-after": "1199271435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198787062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199271435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:12.817000Z",
+        "requested_utc": "2026-12-23T17:49:57.550000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:12.961000Z",
+        "received_utc": "2026-12-23T17:49:57.721000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:12 GMT",
-          "cb-after": "1198786062"
+          "date": "Wed, 23 Dec 2026 17:49:57 GMT",
+          "cb-after": "1199270435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198786062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199270435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:13.195000Z",
+        "requested_utc": "2026-12-23T17:49:57.970000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:13.342000Z",
+        "received_utc": "2026-12-23T17:49:58.588000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:13 GMT",
-          "cb-after": "1198785062"
+          "date": "Wed, 23 Dec 2026 17:49:58 GMT",
+          "cb-after": "1199269435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198785062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199269435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:13.576000Z",
+        "requested_utc": "2026-12-23T17:49:58.842000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:13.811000Z",
+        "received_utc": "2026-12-23T17:49:59.232000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:13 GMT",
-          "cb-after": "1198784062"
+          "date": "Wed, 23 Dec 2026 17:49:59 GMT",
+          "cb-after": "1199268435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198784062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199268435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:14.046000Z",
+        "requested_utc": "2026-12-23T17:49:59.479000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:14.190000Z",
+        "received_utc": "2026-12-23T17:49:59.693000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:14 GMT",
-          "cb-after": "1198783062"
+          "date": "Wed, 23 Dec 2026 17:49:59 GMT",
+          "cb-after": "1199267435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198783062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199267435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:14.425000Z",
+        "requested_utc": "2026-12-23T17:49:59.971000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:14.732000Z",
+        "received_utc": "2026-12-23T17:50:00.506000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:14 GMT",
-          "cb-after": "1198782062"
+          "date": "Wed, 23 Dec 2026 17:50:00 GMT",
+          "cb-after": "1199266435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198782062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199266435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:14.988000Z",
+        "requested_utc": "2026-12-23T17:50:00.762000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:15.193000Z",
+        "received_utc": "2026-12-23T17:50:01.299000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:15 GMT",
-          "cb-after": "1198781062"
+          "date": "Wed, 23 Dec 2026 17:50:01 GMT",
+          "cb-after": "1199265435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198781062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199265435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:15.428000Z",
+        "requested_utc": "2026-12-23T17:50:01.547000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:15.932000Z",
+        "received_utc": "2026-12-23T17:50:02.078000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:15 GMT",
-          "cb-after": "1198780062"
+          "date": "Wed, 23 Dec 2026 17:50:02 GMT",
+          "cb-after": "1199264435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198780062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199264435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:16.167000Z",
+        "requested_utc": "2026-12-23T17:50:02.330000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:16.471000Z",
+        "received_utc": "2026-12-23T17:50:02.801000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:16 GMT",
-          "cb-after": "1198779062"
+          "date": "Wed, 23 Dec 2026 17:50:02 GMT",
+          "cb-after": "1199263435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198779062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199263435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:16.706000Z",
+        "requested_utc": "2026-12-23T17:50:03.057000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:16.889000Z",
+        "received_utc": "2026-12-23T17:50:03.174000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:16 GMT",
-          "cb-after": "1198778062"
+          "date": "Wed, 23 Dec 2026 17:50:03 GMT",
+          "cb-after": "1199262435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198778062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199262435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:17.124000Z",
+        "requested_utc": "2026-12-23T17:50:03.430000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:17.390000Z",
+        "received_utc": "2026-12-23T17:50:03.812000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:17 GMT",
-          "cb-after": "1198777062"
+          "date": "Wed, 23 Dec 2026 17:50:03 GMT",
+          "cb-after": "1199261435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198777062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199261435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:17.625000Z",
+        "requested_utc": "2026-12-23T17:50:04.067000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:17.760000Z",
+        "received_utc": "2026-12-23T17:50:05.710000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:17 GMT",
-          "cb-after": "1198776062"
+          "date": "Wed, 23 Dec 2026 17:50:05 GMT",
+          "cb-after": "1199260435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198776062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199260435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:17.996000Z",
+        "requested_utc": "2026-12-23T17:50:05.962000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:18.314000Z",
+        "received_utc": "2026-12-23T17:50:06.203000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:18 GMT",
-          "cb-after": "1198775062"
+          "date": "Wed, 23 Dec 2026 17:50:06 GMT",
+          "cb-after": "1199259435"
         }
       },
       {
-        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1198775062",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199259435",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:18.549000Z",
+        "requested_utc": "2026-12-23T17:50:06.453000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:18.689000Z",
+        "received_utc": "2026-12-23T17:50:09.072000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:18 GMT",
-          "cb-after": "1198774062"
+          "date": "Wed, 23 Dec 2026 17:50:09 GMT",
+          "cb-after": "1199258435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199258435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:09.329000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:09.758000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:09 GMT",
+          "cb-after": "1199257435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199257435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:10.015000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:10.307000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:10 GMT",
+          "cb-after": "1199256435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199256435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:10.557000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:10.812000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:10 GMT",
+          "cb-after": "1199255435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199255435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:11.065000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:12.008000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:12 GMT",
+          "cb-after": "1199254435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199254435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:12.263000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:12.373000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:12 GMT",
+          "cb-after": "1199253435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199253435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:12.629000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:15.640000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:15 GMT",
+          "cb-after": "1199252435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199252435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:15.889000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:16.082000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:16 GMT",
+          "cb-after": "1199251435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199251435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:16.337000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:16.519000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:16 GMT",
+          "cb-after": "1199250435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199250435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:16.777000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:17.036000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:17 GMT",
+          "cb-after": "1199249435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199249435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:17.299000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:17.514000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:17 GMT",
+          "cb-after": "1199248435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199248435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:17.765000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:17.884000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:17 GMT",
+          "cb-after": "1199247435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199247435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:18.142000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:18.465000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:18 GMT",
+          "cb-after": "1199246435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199246435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:18.721000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:18.944000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:18 GMT",
+          "cb-after": "1199245435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199245435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:19.201000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:19.570000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:19 GMT",
+          "cb-after": "1199244435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199244435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:19.821000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:19.924000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:19 GMT",
+          "cb-after": "1199243435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199243435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:20.177000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:20.307000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:20 GMT",
+          "cb-after": "1199242435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199242435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:20.560000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:20.682000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:20 GMT",
+          "cb-after": "1199241435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199241435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:20.935000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:21.682000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:21 GMT",
+          "cb-after": "1199240435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199240435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:21.939000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:22.227000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:22 GMT",
+          "cb-after": "1199239435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199239435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:22.485000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:24.081000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:24 GMT",
+          "cb-after": "1199238435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199238435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:24.339000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:24.661000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:24 GMT",
+          "cb-after": "1199237435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199237435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:24.910000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:25.412000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:25 GMT",
+          "cb-after": "1199236435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199236435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:25.671000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:26.095000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:26 GMT",
+          "cb-after": "1199235435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199235435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:26.353000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:26.459000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:26 GMT",
+          "cb-after": "1199234435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199234435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:26.713000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:27.487000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:27 GMT",
+          "cb-after": "1199233435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199233435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:27.741000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:28.547000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:28 GMT",
+          "cb-after": "1199232435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199232435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:28.805000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:28.920000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:28 GMT",
+          "cb-after": "1199231435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199231435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:29.213000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:29.587000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:29 GMT",
+          "cb-after": "1199230435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199230435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:29.837000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:30.067000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:30 GMT",
+          "cb-after": "1199229435"
+        }
+      },
+      {
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000&after=1199229435",
+        "attempt": 1,
+        "requested_utc": "2026-12-23T17:50:30.321000Z",
+        "status": 200,
+        "received_utc": "2026-12-23T17:50:30.531000Z",
+        "rate_headers": {
+          "date": "Wed, 23 Dec 2026 17:50:30 GMT",
+          "cb-after": "1199228435"
         }
       }
     ],
@@ -2419,19 +3095,19 @@
       {
         "url": "https://api.exchange.coinbase.com/products/BTC-USD/book?level=2",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:18.853000Z",
+        "requested_utc": "2026-12-23T17:50:30.859000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:18.882000Z",
+        "received_utc": "2026-12-23T17:50:31.061000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:18 GMT"
+          "date": "Wed, 23 Dec 2026 17:50:31 GMT"
         }
       }
     ],
     "futures_oi": [
       {
-        "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&startTime=1798019400000&endTime=1798023300000&limit=30",
+        "url": "https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=5m&startTime=1798044000000&endTime=1798047900000&limit=30",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:18.919000Z",
+        "requested_utc": "2026-12-23T17:50:31.142000Z",
         "status": 451,
         "error": "HTTPError"
       }
@@ -2440,16 +3116,16 @@
       {
         "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&limit=1",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:19.111000Z",
+        "requested_utc": "2026-12-23T17:50:31.391000Z",
         "status": 451,
         "error": "HTTPError"
       }
     ],
     "futures_flow": [
       {
-        "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1798019700000&endTime=1798023299999&limit=1000",
+        "url": "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&startTime=1798044300000&endTime=1798047899999&limit=1000",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:19.188000Z",
+        "requested_utc": "2026-12-23T17:50:31.521000Z",
         "status": 451,
         "error": "HTTPError"
       }
@@ -2458,11 +3134,11 @@
       {
         "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=BTC-USDT-SWAP&period=5m&limit=100",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:19.245000Z",
+        "requested_utc": "2026-12-23T17:50:31.587000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:19.461000Z",
+        "received_utc": "2026-12-23T17:50:31.845000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:19 GMT"
+          "date": "Wed, 23 Dec 2026 17:50:31 GMT"
         }
       }
     ],
@@ -2470,11 +3146,11 @@
       {
         "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=BTC-USDT-SWAP&limit=2",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:19.462000Z",
+        "requested_utc": "2026-12-23T17:50:31.845000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:19.588000Z",
+        "received_utc": "2026-12-23T17:50:32.042000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:19 GMT"
+          "date": "Wed, 23 Dec 2026 17:50:32 GMT"
         }
       }
     ],
@@ -2482,11 +3158,11 @@
       {
         "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=BTC-USDT-SWAP&period=5m&unit=0&limit=100",
         "attempt": 1,
-        "requested_utc": "2026-12-23T10:58:19.589000Z",
+        "requested_utc": "2026-12-23T17:50:32.043000Z",
         "status": 200,
-        "received_utc": "2026-12-23T10:58:19.741000Z",
+        "received_utc": "2026-12-23T17:50:32.237000Z",
         "rate_headers": {
-          "date": "Wed, 23 Dec 2026 10:58:19 GMT"
+          "date": "Wed, 23 Dec 2026 17:50:32 GMT"
         }
       }
     ]
@@ -2517,7 +3193,7 @@
   "cross_exchange_notional_aggregation": "disabled",
   "raw_archive": {
     "file": "lfm32_raw.json.gz",
-    "sha256": "ba3af02d99b4f4a9b6ffa7f181cfc350e49d71b9fc5c4e8a2d3121ee890a8ec1",
+    "sha256": "7b9947cb6969dffae23af8cac0e435ab9dc210d9c46021d21e8e9441fa626f64",
     "storage": "Actions artifact lfm32-source-<run_id>, 30 days retention; local file when run locally",
     "raw_format": "normalized lossless trade fields, boundary trades, original derivatives responses, request audit"
   },
@@ -2528,9 +3204,9 @@
     "USD and USDT never added; native quote thresholds do not assert FX parity.",
     "Phase 1 has no liquidation feed; heatmaps must carry their own source and observation time."
   ],
-  "quality_evaluated_utc": "2026-12-23T10:58:21.556000Z",
-  "data_age_seconds": 0.003,
-  "market_data_age_seconds": 201.556,
+  "quality_evaluated_utc": "2026-12-23T17:50:35.197000Z",
+  "data_age_seconds": 0.005,
+  "market_data_age_seconds": 335.197,
   "monitoring_eligible": true,
   "quality_status": "partial",
   "monitoring_scope": "verified fresh 5m/15m/60m spot trade windows; optional book/derivatives coverage is reported separately",
@@ -2548,7 +3224,7 @@
       "spot_cvd_direction": "sell",
       "per_venue": {
         "binance": {
-          "large_flow_sign": -1,
+          "large_flow_sign": 1,
           "all_flow_sign": -1
         },
         "coinbase": {
@@ -2558,7 +3234,7 @@
       }
     },
     "buy_evidence_score_0_100": null,
-    "observed_evidence_points": 0.0,
+    "observed_evidence_points": 10.0,
     "available_weight": 45,
     "effective_dimensions": [
       "exchange_agreement",
@@ -2582,7 +3258,7 @@
       },
       "price_volume": {
         "weight": 20,
-        "value": 0.0,
+        "value": 0.5,
         "reason": "15m trade price direction and last5m BTC volume vs preceding two 5m mean"
       },
       "book_absorption": {
@@ -2605,23 +3281,23 @@
     "version": "1",
     "per_venue": {
       "binance": {
-        "score_0_100": 27.275,
-        "observed_points": 27.275,
+        "score_0_100": 46.065,
+        "observed_points": 46.065,
         "available_weight": 100,
         "dimensions": {
           "all_taker_flow": {
             "weight": 50,
-            "value": 0.3753106942441639,
+            "value": 0.4435581728011303,
             "reason": "15m taker buy / (buy + sell), native quote amounts within this venue"
           },
           "relative_large_records": {
             "weight": 25,
-            "value": 0.3403888036408236,
+            "value": 0.45549677497886987,
             "reason": "15m buy share of feed records above this venue's same-window 60m empirical quantile; record granularity differs across venues"
           },
           "price_volume": {
             "weight": 25,
-            "value": 0,
+            "value": 0.5,
             "reason": "15m price direction with last5m BTC volume vs previous two 5m bars; inconclusive=0.5"
           }
         },
@@ -2636,23 +3312,23 @@
         "confidence": "limited_unvalidated"
       },
       "coinbase": {
-        "score_0_100": 30.131,
-        "observed_points": 30.131,
+        "score_0_100": 37.696,
+        "observed_points": 37.696,
         "available_weight": 100,
         "dimensions": {
           "all_taker_flow": {
             "weight": 50,
-            "value": 0.43254203148874465,
+            "value": 0.34672591697001626,
             "reason": "15m taker buy / (buy + sell), native quote amounts within this venue"
           },
           "relative_large_records": {
             "weight": 25,
-            "value": 0.3401409528652234,
+            "value": 0.31439803223408647,
             "reason": "15m buy share of feed records above this venue's same-window 60m empirical quantile; record granularity differs across venues"
           },
           "price_volume": {
             "weight": 25,
-            "value": 0,
+            "value": 0.5,
             "reason": "15m price direction with last5m BTC volume vs previous two 5m bars; inconclusive=0.5"
           }
         },
