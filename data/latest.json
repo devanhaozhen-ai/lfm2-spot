@@ -1,27 +1,27 @@
 {
   "schema_version": "1.0",
-  "generated_utc": "2026-12-26T09:42:01.631000Z",
-  "latest_closed_5m_end_utc": "2026-12-26T09:40:00Z",
+  "generated_utc": "2026-12-26T15:54:44.661000Z",
+  "latest_closed_5m_end_utc": "2026-12-26T15:50:00Z",
   "markets": {
     "binance": {
       "15m": {
         "coverage": "complete",
         "intervals": 3,
         "expected": 3,
-        "buy_usd": 955843.09,
-        "sell_usd": 2650977.68,
-        "cvd_usd": -1695134.59,
-        "taker_ratio": 0.36056,
+        "buy_usd": 1512301.01,
+        "sell_usd": 2082696.43,
+        "cvd_usd": -570395.42,
+        "taker_ratio": 0.72613,
         "missing_intervals": []
       },
       "60m": {
         "coverage": "complete",
         "intervals": 12,
         "expected": 12,
-        "buy_usd": 4425884.21,
-        "sell_usd": 6423225.09,
-        "cvd_usd": -1997340.88,
-        "taker_ratio": 0.68904,
+        "buy_usd": 6774133.12,
+        "sell_usd": 6116594.23,
+        "cvd_usd": 657538.89,
+        "taker_ratio": 1.1075,
         "missing_intervals": []
       }
     },
@@ -30,20 +30,20 @@
         "coverage": "complete",
         "intervals": 3,
         "expected": 3,
-        "buy_usd": 482334.69,
-        "sell_usd": 786852.84,
-        "cvd_usd": -304518.15,
-        "taker_ratio": 0.61299,
+        "buy_usd": 728739.91,
+        "sell_usd": 676224.76,
+        "cvd_usd": 52515.15,
+        "taker_ratio": 1.07766,
         "missing_intervals": []
       },
       "60m": {
         "coverage": "complete",
         "intervals": 12,
         "expected": 12,
-        "buy_usd": 1546630.91,
-        "sell_usd": 1997019.02,
-        "cvd_usd": -450388.11,
-        "taker_ratio": 0.77447,
+        "buy_usd": 4383908.6,
+        "sell_usd": 3907698.41,
+        "cvd_usd": 476210.19,
+        "taker_ratio": 1.12186,
         "missing_intervals": []
       }
     }
@@ -51,25 +51,25 @@
   "last_intervals": [
     {
       "exchange": "binance",
-      "start_utc": "2026-12-26T09:35:00Z",
-      "end_utc": "2026-12-26T09:40:00Z",
-      "buy_usd": 172909.57,
-      "sell_usd": 1538686.48,
-      "cvd_usd": -1365776.91,
-      "taker_ratio": 0.11237,
-      "trades": 5714,
+      "start_utc": "2026-12-26T15:45:00Z",
+      "end_utc": "2026-12-26T15:50:00Z",
+      "buy_usd": 513482.48,
+      "sell_usd": 779300.22,
+      "cvd_usd": -265817.74,
+      "taker_ratio": 0.6589,
+      "trades": 4709,
       "coverage": "complete",
       "reason": "1m closed candle taker quote volumes"
     },
     {
       "exchange": "coinbase",
-      "start_utc": "2026-12-26T09:35:00Z",
-      "end_utc": "2026-12-26T09:40:00Z",
-      "buy_usd": 176733.38,
-      "sell_usd": 365248.3,
-      "cvd_usd": -188514.92,
-      "taker_ratio": 0.48387,
-      "trades": 1878,
+      "start_utc": "2026-12-26T15:45:00Z",
+      "end_utc": "2026-12-26T15:50:00Z",
+      "buy_usd": 312968.31,
+      "sell_usd": 152871.88,
+      "cvd_usd": 160096.43,
+      "taker_ratio": 2.04726,
+      "trades": 1971,
       "coverage": "complete",
       "reason": ""
     }
@@ -79,7 +79,9 @@
     "Incomplete or stale data must not be used for directional signals.",
     "Binance legacy *_usd fields are USDT amounts, not converted USD. Do not add Binance and Coinbase notionals without an exchange rate."
   ],
-  "errors": {},
+  "errors": {
+    "coinbase": "pagination limit reached"
+  },
   "market_units": {
     "binance": {
       "symbol": "BTCUSDT",
@@ -95,8 +97,8 @@
     }
   },
   "cross_exchange_notional_aggregation": "disabled",
-  "collection_started_utc": "2026-12-26T09:40:37.752000Z",
-  "backfill_start_utc": "2026-12-26T03:40:00Z",
+  "collection_started_utc": "2026-12-26T15:53:24.937000Z",
+  "backfill_start_utc": "2026-12-26T09:50:00Z",
   "source_audit": {
     "data-api.binance.vision": {
       "requests": 1,
@@ -108,26 +110,26 @@
       "quote_currency": "USDT"
     },
     "api.exchange.coinbase.com": {
-      "requests": 177,
+      "requests": 200,
       "retries": 0
     },
     "coinbase": {
-      "pages": 177,
+      "pages": 200,
       "page_limit": 200,
-      "unique_trades": 177000,
+      "unique_trades": 200000,
       "duplicate_trades": 0,
       "trade_id_gaps": 0,
-      "newest_trade_utc": "2026-12-26T09:40:35.614000Z",
-      "oldest_trade_utc": "2026-12-26T03:38:00.781000Z",
+      "newest_trade_utc": "2026-12-26T15:53:23.340000Z",
+      "oldest_trade_utc": "2026-12-26T10:06:36.883000Z",
       "snapshot_covers_end": true,
-      "stop_reason": "reached before requested start",
+      "stop_reason": "pagination limit reached",
       "quote_currency": "USD"
     }
   },
   "history_quality": {
     "binance": {
       "coverage": "incomplete",
-      "missing_count": 7147,
+      "missing_count": 7149,
       "missing_intervals": [
         "2026-10-10T17:45:00Z",
         "2026-10-10T17:50:00Z",
@@ -231,11 +233,11 @@
         "2026-10-11T02:00:00Z"
       ],
       "missing_list_truncated": true,
-      "outside_backfill_horizon": 7147
+      "outside_backfill_horizon": 7149
     },
     "coinbase": {
       "coverage": "incomplete",
-      "missing_count": 10934,
+      "missing_count": 10940,
       "missing_intervals": [
         "2026-10-10T17:45:00Z",
         "2026-10-10T17:50:00Z",
@@ -339,16 +341,16 @@
         "2026-10-11T02:00:00Z"
       ],
       "missing_list_truncated": true,
-      "outside_backfill_horizon": 10934
+      "outside_backfill_horizon": 10936
     }
   },
   "collection_mode": "scheduled",
-  "request_id": "51929542453",
-  "collection_run_id": "51929542453",
+  "request_id": "51971109634",
+  "collection_run_id": "51971109634",
   "data_age_seconds": 0,
-  "market_data_age_seconds": 121.631,
+  "market_data_age_seconds": 284.661,
   "stale_after_seconds": 900,
-  "quality_evaluated_utc": "2026-12-26T09:42:01.631000Z",
+  "quality_evaluated_utc": "2026-12-26T15:54:44.661000Z",
   "missing_intervals": {
     "binance": {
       "15m": [],
